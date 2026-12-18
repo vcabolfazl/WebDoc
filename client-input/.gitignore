@@ -1,0 +1,9 @@
+# PUBLIC MASTER MODE — managed by scripts/init-project.mjs
+# Client documents, assets, and confidential files are ignored in the public master repository.
+# Only directory markers, this file, and README.md are tracked.
+# In a PRIVATE project repository, init-project.mjs switches this file to private-project mode.
+*
+!*/
+!.gitkeep
+!.gitignore
+!README.md

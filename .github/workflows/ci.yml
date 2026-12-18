@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  framework:
+    name: Framework checks (no secrets, tests)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Secret and public/private boundary scan
+        run: node scripts/check-secrets.mjs
+      - name: Framework unit tests
+        run: node --test scripts/tests/framework.test.mjs
+      - name: Syntax check scripts
+        run: |
+          for f in scripts/*.mjs scripts/lib/*.mjs; do node --check "$f"; done
+      - name: Offline onboarding smoke check (no writes)
+        run: node scripts/onboard.mjs --offline --no-write --no-templates --json > /dev/null || test $? -eq 2
+
+  qa:
+    name: Reference prototype QA toolkit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install QA dependencies (no browser download)
+        working-directory: qa
+        run: npm ci
+      - name: Static design audit
+        run: node qa/scripts/design-audit.mjs
+      - name: Design token audit
+        run: node qa/scripts/design-system-audit.mjs
+      - name: Accessibility audit (installed Chrome)
+        run: node qa/scripts/axe-audit.mjs
+      - name: Screenshots and overflow
+        run: node qa/scripts/screenshot.mjs
+      - name: Runtime and interaction scenario
+        run: node qa/scripts/runtime-audit.mjs --extra qa/scenarios/prototype-smoke.mjs
+      - name: Elementor structural diff fixture check
+        run: node qa/scripts/elementor-structural-diff.mjs --before qa/fixtures/elementor/page-before.json --after qa/fixtures/elementor/page-after.json --fail-on-removed
+
+# Note: gate.mjs relies on a reviewed qa/reports/review.json. In a private project
+# that record is created only after a real review, so the CI gate is intentionally
+# not run here. Run `node qa/scripts/gate.mjs` locally as part of the Definition of Done.

@@ -1,0 +1,39 @@
+# Dependencies (runtime framework scripts have no npm dependencies; QA deps live in qa/)
+node_modules/
+qa/node_modules/
+
+# Local environment / secrets (never commit real values)
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.pem
+*.p12
+*.pfx
+*.sql
+*.sqlite
+*.db
+*.kdbx
+id_rsa*
+id_ed25519*
+.netrc
+.npmrc
+.pypirc
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Scratch outputs (never commit ad-hoc inspection files)
+qa/reports/_tmp/
+qa/_inspect.mjs
+.framework-cache/
+
+# Note: folder-level .gitignore files enforce repository mode:
+#   client-input/.gitignore  -> public-master hides client content; private-project permits it
+#   workspace/.gitignore     -> public-master hides generated output; private-project tracks reports
+# scripts/init-project.mjs rewrites both for private project repositories.

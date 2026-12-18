@@ -1,0 +1,8 @@
+# PUBLIC MASTER MODE — managed by scripts/init-project.mjs
+# Generated discovery, readiness, index, and scratch files are local only in this repository.
+# In a PRIVATE project repository this file is replaced with templates/modes/workspace.private.gitignore.
+*
+!*/
+!.gitkeep
+!.gitignore
+!README.md

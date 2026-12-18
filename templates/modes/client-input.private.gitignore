@@ -1,0 +1,23 @@
+# PRIVATE PROJECT MODE — managed by scripts/init-project.mjs
+# Client documents and assets supplied for this private project may be tracked.
+# Never commit credentials, tokens, private keys, environment files, or database dumps.
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.pem
+*.p12
+*.pfx
+*.sql
+*.sqlite
+*.db
+*.kdbx
+id_rsa*
+id_ed25519*
+.netrc
+.npmrc
+.pypirc
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,35 @@
+{
+  "target": "prototype/index.html",
+  "kind": "prototype",
+  "reviewer": "عامل هوش مصنوعی — نقش بازبین QA (بازبینی این نشست، نه تأیید انسانی مستقل)",
+  "reviewedAt": "2026-12-18",
+  "scenarioRan": true,
+  "manualChecks": {
+    "keyboard": true,
+    "focusVisible": true,
+    "contrast": true,
+    "responsive": true,
+    "technicalIntegrity": true
+  },
+  "scores": {
+    "artDirection": 17,
+    "visualDesign": 18,
+    "uiTypography": 14,
+    "uxUsability": 14,
+    "motion": 8,
+    "responsive": 9,
+    "technical": 9
+  },
+  "manualGates": {
+    "E": {
+      "status": "na",
+      "note": "هدف این بازبینی پیش‌نمونهٔ محلی (kind=prototype) است و صفحهٔ المنتور واقعی وجود ندارد؛ Gate E برای صفحهٔ المنتور الزامی است."
+    },
+    "F": {
+      "status": "pass",
+      "note": "شواهد: runtime-audit با LCP آزمایشگاهی حداکثر 664ms و CLS صفر در سه عرض، و رعایت بودجه‌های حجم در design-audit. این دادهٔ آزمایشگاهی است و جای دادهٔ میدانی CWV را نمی‌گیرد."
+    }
+  },
+  "fieldCwv": null,
+  "notes": "بازبینی چشمی سه اسکرین‌شات ۱۴۴۰/۷۶۸/۳۹۰ انجام شد: چیدمان RTL، سلسله‌مراتب بصری، فرم و نوار تیره سالم و بدون سرریز افقی است. سناریوی prototype-smoke در سه عرض اجرا شد (ناوبری موبایل و بستن با Escape، تب‌های ARIA با کلیدهای RTL، آکاردئون، اعتبارسنجی فرم و reveal). axe در هر سه عرض ۰ نقض و ۱ قاعدهٔ incomplete (color-contrast) داشت؛ کنتراست جفت‌رنگ‌های اصلی توکن‌ها به‌صورت محاسبه‌ای بررسی شد و کمینهٔ آن‌ها از ۴.۵ بالاتر است (مثلاً accent روی accent-soft برابر ۴.۷۰ و muted روی surface-alt برابر ۵.۰۶). محدودیت‌ها: این بازبینی تأیید انسانی/کارفرما نیست، دادهٔ میدانی CWV ندارد و صفحهٔ المنتور واقعی بررسی نشده است."
+}

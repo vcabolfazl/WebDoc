@@ -1,0 +1,115 @@
+/* ==========================================================================
+   وبداک — توکن‌های طراحی (منبع یکتای حقیقت بصری)
+   این فایل تنها جایی است که مقادیر خام رنگ، فونت، شعاع، سایه و حرکت مجاز است.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/Vazirmatn-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  /* Preloaded locally; `optional` guarantees zero late-swap layout shift (lab CLS). */
+  font-display: optional;
+}
+
+:root {
+  color-scheme: light;
+
+  /* ---------- رنگ: سطوح و متن ---------- */
+  --color-bg: #f4eee2;
+  --color-surface: #fbf8f1;
+  --color-surface-alt: #ece4d4;
+  --color-ink: #16181c;
+  --color-ink-soft: #3a3e47;
+  --color-muted: #5b5f69;
+  --color-line: #d6cdbb;
+  --color-line-strong: #857a66;
+
+  /* ---------- رنگ: برند و معنا ---------- */
+  --color-primary: #1b4f7a;
+  --color-primary-strong: #123a5c;
+  --color-primary-soft: #dde8f1;
+  --color-on-primary: #ffffff;
+  --color-accent: #a8401c;
+  --color-accent-strong: #7d2e12;
+  --color-accent-soft: #f3ddd0;
+  --color-success: #1f6b47;
+  --color-success-soft: #dcefe4;
+  --color-danger: #9f2a24;
+  --color-danger-soft: #f6ddd9;
+
+  /* ---------- رنگ: نوار تیره (تأکید سرمه‌ای) ---------- */
+  --color-ink-band: #14161a;
+  --color-ink-band-raised: #1e2128;
+  --color-on-ink: #f4eee2;
+  --color-on-ink-muted: #c7c1b5;
+  --color-ink-band-line: #3a3d45;
+  --color-amber: #ffd58a;
+
+  /* ---------- فوکوس ---------- */
+  --color-focus: #1257b8;
+
+  /* ---------- تایپوگرافی ---------- */
+  --font-display: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
+  --font-body: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.375rem;
+  --text-xl: clamp(1.5rem, 1.25rem + 1vw, 1.9rem);
+  --text-2xl: clamp(1.9rem, 1.45rem + 2vw, 2.75rem);
+  --text-display: clamp(2.6rem, 1.7rem + 4.2vw, 4.75rem);
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-black: 800;
+
+  --leading-tight: 1.2;
+  --leading-snug: 1.45;
+  --leading-relaxed: 1.85;
+
+  /* ---------- فاصله‌گذاری ---------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* ---------- گوشه‌ها ---------- */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 999px;
+
+  /* ---------- سایه ---------- */
+  --shadow-sm: 0 1px 2px rgb(22 24 28 / 0.07), 0 1px 1px rgb(22 24 28 / 0.04);
+  --shadow-md: 0 14px 36px -16px rgb(22 24 28 / 0.28), 0 3px 8px rgb(22 24 28 / 0.06);
+
+  /* ---------- حرکت ---------- */
+  --dur-fast: 140ms;
+  --dur-base: 240ms;
+  --dur-slow: 560ms;
+  --dur-reduced: 1ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* ---------- چیدمان ---------- */
+  --container: 75rem;
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --measure: 64ch;
+  --header-h: 4.25rem;
+
+  /* ---------- لایه‌ها ---------- */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-skip: 100;
+}

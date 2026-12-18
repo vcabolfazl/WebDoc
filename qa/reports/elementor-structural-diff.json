@@ -1,0 +1,146 @@
+{
+  "tool": "elementor-structural-diff",
+  "generatedAt": "2026-12-18T12:37:26.113Z",
+  "inputs": {
+    "before": "qa/fixtures/elementor/page-before.json",
+    "after": "qa/fixtures/elementor/page-after.json"
+  },
+  "counts": {
+    "before": {
+      "elements": 22,
+      "byKind": {
+        "containers": 9,
+        "widgets": 13
+      }
+    },
+    "after": {
+      "elements": 29,
+      "byKind": {
+        "containers": 11,
+        "widgets": 18
+      }
+    }
+  },
+  "summary": {
+    "added": 7,
+    "removed": 0,
+    "moved": 0,
+    "typeChanges": 0,
+    "settingsChanged": 2,
+    "unchanged": 20
+  },
+  "added": [
+    {
+      "key": "id:a400001",
+      "id": "a400001",
+      "type": "container",
+      "path": "3",
+      "parent": "(root)",
+      "settingsKeys": [
+        "content_width",
+        "flex_direction"
+      ]
+    },
+    {
+      "key": "id:b400001",
+      "id": "b400001",
+      "type": "heading",
+      "path": "3.0",
+      "parent": "3",
+      "settingsKeys": [
+        "align",
+        "header_size",
+        "title"
+      ]
+    },
+    {
+      "key": "id:b400002",
+      "id": "b400002",
+      "type": "loop-grid",
+      "path": "3.1",
+      "parent": "3",
+      "settingsKeys": [
+        "columns",
+        "columns_mobile",
+        "columns_tablet",
+        "posts_per_page",
+        "posts_post_type",
+        "template_id"
+      ]
+    },
+    {
+      "key": "id:b400003",
+      "id": "b400003",
+      "type": "button",
+      "path": "3.2",
+      "parent": "3",
+      "settingsKeys": [
+        "link",
+        "text"
+      ]
+    },
+    {
+      "key": "id:a500001",
+      "id": "a500001",
+      "type": "container",
+      "path": "4",
+      "parent": "(root)",
+      "settingsKeys": [
+        "content_width",
+        "flex_direction"
+      ]
+    },
+    {
+      "key": "id:b500001",
+      "id": "b500001",
+      "type": "heading",
+      "path": "4.0",
+      "parent": "4",
+      "settingsKeys": [
+        "header_size",
+        "title"
+      ]
+    },
+    {
+      "key": "id:b500002",
+      "id": "b500002",
+      "type": "button",
+      "path": "4.1",
+      "parent": "4",
+      "settingsKeys": [
+        "link",
+        "text"
+      ]
+    }
+  ],
+  "removed": [],
+  "moved": [],
+  "typeChanges": [],
+  "settingsChanges": [
+    {
+      "id": "b100001",
+      "type": "heading",
+      "path": "0.0.0",
+      "changedKeys": [
+        "(values changed in existing keys)"
+      ],
+      "keysRemoved": [],
+      "keysAdded": []
+    },
+    {
+      "id": "b100003",
+      "type": "button",
+      "path": "0.0.2",
+      "changedKeys": [
+        "(values changed in existing keys)"
+      ],
+      "keysRemoved": [],
+      "keysAdded": []
+    }
+  ],
+  "warnings": [],
+  "structuralCheck": {
+    "verdict": "SAFE",
+    "detail": "No elements were removed or retyped."
+  }
+}

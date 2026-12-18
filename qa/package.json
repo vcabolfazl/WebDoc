@@ -1,0 +1,20 @@
+{
+  "name": "webdoc-qa",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local QA toolkit for the WebDoc website design assistant (evidence-based gates).",
+  "scripts": {
+    "shots": "node scripts/screenshot.mjs",
+    "axe": "node scripts/axe-audit.mjs",
+    "design": "node scripts/design-audit.mjs",
+    "tokens": "node scripts/design-system-audit.mjs",
+    "runtime": "node scripts/runtime-audit.mjs",
+    "structdiff": "node scripts/elementor-structural-diff.mjs",
+    "gate": "node scripts/gate.mjs"
+  },
+  "dependencies": {
+    "axe-core": "4.14.1",
+    "playwright-core": "1.66.1"
+  }
+}

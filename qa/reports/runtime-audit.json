@@ -1,0 +1,620 @@
+{
+  "tool": "runtime-audit",
+  "generatedAt": "2026-12-18T12:52:36.726Z",
+  "target": "prototype/index.html",
+  "engine": "Chrome 158.0.8127.108",
+  "scenario": "qa/scenarios/prototype-smoke.mjs",
+  "measurement": "lab (local headless Chrome, cold load, no network throttling) — not field data",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "overflowPx": 0,
+      "offenders": [],
+      "errors": {
+        "console": [],
+        "page": [],
+        "requests": []
+      },
+      "metrics": {
+        "lcpMs": 664,
+        "lcpElement": "h1#hero-title.hero__title",
+        "cls": 0,
+        "layoutShifts": 0,
+        "longTasks": 2,
+        "shiftLog": [],
+        "domNodes": 532,
+        "resourceCount": 5,
+        "transferKb": 160.4,
+        "navDclMs": 57,
+        "navLoadMs": 486,
+        "pageHeight": 7340
+      },
+      "fonts": {
+        "status": "loaded",
+        "count": 1,
+        "failed": []
+      },
+      "touchTargets": {
+        "checked": 35,
+        "violations": 0,
+        "samples": []
+      },
+      "checks": [
+        {
+          "id": "console-errors",
+          "code": "RT-console-error",
+          "severity": "error",
+          "pass": true,
+          "detail": "0 console error(s)"
+        },
+        {
+          "id": "page-errors",
+          "code": "RT-page-error",
+          "severity": "error",
+          "pass": true,
+          "detail": "0 uncaught page error(s)"
+        },
+        {
+          "id": "request-failures",
+          "code": "RT-request-failed",
+          "severity": "error",
+          "pass": true,
+          "detail": "0 failed/4xx+ request(s)"
+        },
+        {
+          "id": "horizontal-overflow",
+          "code": "RT-overflow-horizontal",
+          "severity": "error",
+          "pass": true,
+          "detail": "overflow 0px"
+        },
+        {
+          "id": "images-loaded",
+          "code": "RT-image-broken",
+          "severity": "error",
+          "pass": true,
+          "detail": "all images loaded"
+        },
+        {
+          "id": "anchors-resolve",
+          "code": "RT-anchor-missing",
+          "severity": "error",
+          "pass": true,
+          "detail": "all in-page anchors resolve"
+        },
+        {
+          "id": "duplicate-ids",
+          "code": "RT-duplicate-id",
+          "severity": "error",
+          "pass": true,
+          "detail": "all ids unique"
+        },
+        {
+          "id": "fonts-loaded",
+          "code": "RT-font-failed",
+          "severity": "error",
+          "pass": true,
+          "detail": "document.fonts: loaded, 1 face(s), failed 0"
+        },
+        {
+          "id": "touch-targets",
+          "code": "RT-target-size",
+          "severity": "error",
+          "pass": true,
+          "detail": "all visible interactive targets ≥ 24×24px"
+        },
+        {
+          "id": "perf-lcp",
+          "code": "RT-perf-lcp",
+          "severity": "error",
+          "pass": true,
+          "detail": "lab LCP 664ms (target ≤ 2500ms) on h1#hero-title.hero__title"
+        },
+        {
+          "id": "perf-cls",
+          "code": "RT-perf-cls",
+          "severity": "error",
+          "pass": true,
+          "detail": "lab CLS 0 (target ≤ 0.1)"
+        },
+        {
+          "id": "nav-link-navigates",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "hash=\"#components\", target in view=true (desktop)"
+        },
+        {
+          "id": "tabs-click",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "clicked second tab → selected=true, panel visible=true, first hidden=true (desktop)"
+        },
+        {
+          "id": "tabs-keyboard-rtl",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "ArrowLeft → focus=tab-motion, third panel visible=true (desktop)"
+        },
+        {
+          "id": "tabs-keyboard-back",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "ArrowRight → focus=tab-space, second panel visible=true (desktop)"
+        },
+        {
+          "id": "tabs-home-key",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "Home → focus=tab-type, first panel visible=true (desktop)"
+        },
+        {
+          "id": "accordion-opens",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "third item open=true, body visible=true (desktop)"
+        },
+        {
+          "id": "form-empty-validation",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "empty submit → 4 inline errors, aria-invalid=\"true\", focus=\"name\" (desktop)"
+        },
+        {
+          "id": "form-partial-validation",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "partial invalid → emailError=true, messageError=true, focus=\"email\" (desktop)"
+        },
+        {
+          "id": "form-valid-success",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "valid submit → status shown=true, errors visible=0, form reset=true (desktop)"
+        },
+        {
+          "id": "reveal-completes",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "14/14 reveal elements visible after scrolling (desktop)"
+        }
+      ],
+      "failed": 0
+    },
+    {
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "overflowPx": 0,
+      "offenders": [],
+      "errors": {
+        "console": [],
+        "page": [],
+        "requests": []
+      },
+      "metrics": {
+        "lcpMs": 332,
+        "lcpElement": "h1#hero-title.hero__title",
+        "cls": 0,
+        "layoutShifts": 0,
+        "longTasks": 1,
+        "shiftLog": [],
+        "domNodes": 532,
+        "resourceCount": 5,
+        "transferKb": 160.4,
+        "navDclMs": 42,
+        "navLoadMs": 275,
+        "pageHeight": 9359
+      },
+      "fonts": {
+        "status": "loaded",
+        "count": 1,
+        "failed": []
+      },
+      "touchTargets": {
+        "checked": 31,
+        "violations": 0,
+        "samples": []
+      },
+      "checks": [
+        {
+          "id": "console-errors",
+          "code": "RT-console-error",
+          "severity": "error",
+          "pass": true,
+          "detail": "0 console error(s)"
+        },
+        {
+          "id": "page-errors",
+          "code": "RT-page-error",
+          "severity": "error",
+          "pass": true,
+          "detail": "0 uncaught page error(s)"
+        },
+        {
+          "id": "request-failures",
+          "code": "RT-request-failed",
+          "severity": "error",
+          "pass": true,
+          "detail": "0 failed/4xx+ request(s)"
+        },
+        {
+          "id": "horizontal-overflow",
+          "code": "RT-overflow-horizontal",
+          "severity": "error",
+          "pass": true,
+          "detail": "overflow 0px"
+        },
+        {
+          "id": "images-loaded",
+          "code": "RT-image-broken",
+          "severity": "error",
+          "pass": true,
+          "detail": "all images loaded"
+        },
+        {
+          "id": "anchors-resolve",
+          "code": "RT-anchor-missing",
+          "severity": "error",
+          "pass": true,
+          "detail": "all in-page anchors resolve"
+        },
+        {
+          "id": "duplicate-ids",
+          "code": "RT-duplicate-id",
+          "severity": "error",
+          "pass": true,
+          "detail": "all ids unique"
+        },
+        {
+          "id": "fonts-loaded",
+          "code": "RT-font-failed",
+          "severity": "error",
+          "pass": true,
+          "detail": "document.fonts: loaded, 1 face(s), failed 0"
+        },
+        {
+          "id": "touch-targets",
+          "code": "RT-target-size",
+          "severity": "error",
+          "pass": true,
+          "detail": "all visible interactive targets ≥ 24×24px"
+        },
+        {
+          "id": "perf-lcp",
+          "code": "RT-perf-lcp",
+          "severity": "error",
+          "pass": true,
+          "detail": "lab LCP 332ms (target ≤ 2500ms) on h1#hero-title.hero__title"
+        },
+        {
+          "id": "perf-cls",
+          "code": "RT-perf-cls",
+          "severity": "error",
+          "pass": true,
+          "detail": "lab CLS 0 (target ≤ 0.1)"
+        },
+        {
+          "id": "nav-toggle-opens",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "aria-expanded=\"true\", nav visible=true (tablet)"
+        },
+        {
+          "id": "nav-escape-closes",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "Escape → aria-expanded=\"false\", nav visible=false, focus returned=true (tablet)"
+        },
+        {
+          "id": "nav-link-navigates",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "hash=\"#components\", aria-expanded=\"false\" after link click (tablet)"
+        },
+        {
+          "id": "tabs-click",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "clicked second tab → selected=true, panel visible=true, first hidden=true (tablet)"
+        },
+        {
+          "id": "tabs-keyboard-rtl",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "ArrowLeft → focus=tab-motion, third panel visible=true (tablet)"
+        },
+        {
+          "id": "tabs-keyboard-back",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "ArrowRight → focus=tab-space, second panel visible=true (tablet)"
+        },
+        {
+          "id": "tabs-home-key",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "Home → focus=tab-type, first panel visible=true (tablet)"
+        },
+        {
+          "id": "accordion-opens",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "third item open=true, body visible=true (tablet)"
+        },
+        {
+          "id": "form-empty-validation",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "empty submit → 4 inline errors, aria-invalid=\"true\", focus=\"name\" (tablet)"
+        },
+        {
+          "id": "form-partial-validation",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "partial invalid → emailError=true, messageError=true, focus=\"email\" (tablet)"
+        },
+        {
+          "id": "form-valid-success",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "valid submit → status shown=true, errors visible=0, form reset=true (tablet)"
+        },
+        {
+          "id": "reveal-completes",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "14/14 reveal elements visible after scrolling (tablet)"
+        }
+      ],
+      "failed": 0
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "overflowPx": 0,
+      "offenders": [],
+      "errors": {
+        "console": [],
+        "page": [],
+        "requests": []
+      },
+      "metrics": {
+        "lcpMs": 260,
+        "lcpElement": "h1#hero-title.hero__title",
+        "cls": 0,
+        "layoutShifts": 0,
+        "longTasks": 1,
+        "shiftLog": [],
+        "domNodes": 532,
+        "resourceCount": 5,
+        "transferKb": 160.4,
+        "navDclMs": 35,
+        "navLoadMs": 243,
+        "pageHeight": 12561
+      },
+      "fonts": {
+        "status": "loaded",
+        "count": 1,
+        "failed": []
+      },
+      "touchTargets": {
+        "checked": 31,
+        "violations": 0,
+        "samples": []
+      },
+      "checks": [
+        {
+          "id": "console-errors",
+          "code": "RT-console-error",
+          "severity": "error",
+          "pass": true,
+          "detail": "0 console error(s)"
+        },
+        {
+          "id": "page-errors",
+          "code": "RT-page-error",
+          "severity": "error",
+          "pass": true,
+          "detail": "0 uncaught page error(s)"
+        },
+        {
+          "id": "request-failures",
+          "code": "RT-request-failed",
+          "severity": "error",
+          "pass": true,
+          "detail": "0 failed/4xx+ request(s)"
+        },
+        {
+          "id": "horizontal-overflow",
+          "code": "RT-overflow-horizontal",
+          "severity": "error",
+          "pass": true,
+          "detail": "overflow 0px"
+        },
+        {
+          "id": "images-loaded",
+          "code": "RT-image-broken",
+          "severity": "error",
+          "pass": true,
+          "detail": "all images loaded"
+        },
+        {
+          "id": "anchors-resolve",
+          "code": "RT-anchor-missing",
+          "severity": "error",
+          "pass": true,
+          "detail": "all in-page anchors resolve"
+        },
+        {
+          "id": "duplicate-ids",
+          "code": "RT-duplicate-id",
+          "severity": "error",
+          "pass": true,
+          "detail": "all ids unique"
+        },
+        {
+          "id": "fonts-loaded",
+          "code": "RT-font-failed",
+          "severity": "error",
+          "pass": true,
+          "detail": "document.fonts: loaded, 1 face(s), failed 0"
+        },
+        {
+          "id": "touch-targets",
+          "code": "RT-target-size",
+          "severity": "error",
+          "pass": true,
+          "detail": "all visible interactive targets ≥ 24×24px"
+        },
+        {
+          "id": "perf-lcp",
+          "code": "RT-perf-lcp",
+          "severity": "error",
+          "pass": true,
+          "detail": "lab LCP 260ms (target ≤ 2500ms) on h1#hero-title.hero__title"
+        },
+        {
+          "id": "perf-cls",
+          "code": "RT-perf-cls",
+          "severity": "error",
+          "pass": true,
+          "detail": "lab CLS 0 (target ≤ 0.1)"
+        },
+        {
+          "id": "nav-toggle-opens",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "aria-expanded=\"true\", nav visible=true (mobile)"
+        },
+        {
+          "id": "nav-escape-closes",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "Escape → aria-expanded=\"false\", nav visible=false, focus returned=true (mobile)"
+        },
+        {
+          "id": "nav-link-navigates",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "hash=\"#components\", aria-expanded=\"false\" after link click (mobile)"
+        },
+        {
+          "id": "tabs-click",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "clicked second tab → selected=true, panel visible=true, first hidden=true (mobile)"
+        },
+        {
+          "id": "tabs-keyboard-rtl",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "ArrowLeft → focus=tab-motion, third panel visible=true (mobile)"
+        },
+        {
+          "id": "tabs-keyboard-back",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "ArrowRight → focus=tab-space, second panel visible=true (mobile)"
+        },
+        {
+          "id": "tabs-home-key",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "Home → focus=tab-type, first panel visible=true (mobile)"
+        },
+        {
+          "id": "accordion-opens",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "third item open=true, body visible=true (mobile)"
+        },
+        {
+          "id": "form-empty-validation",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "empty submit → 4 inline errors, aria-invalid=\"true\", focus=\"name\" (mobile)"
+        },
+        {
+          "id": "form-partial-validation",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "partial invalid → emailError=true, messageError=true, focus=\"email\" (mobile)"
+        },
+        {
+          "id": "form-valid-success",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "valid submit → status shown=true, errors visible=0, form reset=true (mobile)"
+        },
+        {
+          "id": "reveal-completes",
+          "code": "RT-scenario",
+          "severity": "error",
+          "pass": true,
+          "detail": "14/14 reveal elements visible after scrolling (mobile)"
+        }
+      ],
+      "failed": 0
+    }
+  ],
+  "summary": {
+    "totalChecks": 67,
+    "passedChecks": 67,
+    "failedChecks": 0,
+    "failed": [],
+    "performance": {
+      "lcpMsMax": 664,
+      "clsMax": 0,
+      "domNodesMax": 532,
+      "transferKbMax": 160.4
+    },
+    "cwvLab": {
+      "lcpMs": {
+        "max": 664,
+        "threshold": 2500,
+        "pass": true
+      },
+      "cls": {
+        "max": 0,
+        "threshold": 0.1,
+        "pass": true
+      }
+    }
+  }
+}

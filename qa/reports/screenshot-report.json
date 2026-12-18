@@ -1,0 +1,44 @@
+{
+  "tool": "screenshot",
+  "generatedAt": "2026-12-18T12:38:01.985Z",
+  "target": "prototype/index.html",
+  "engine": "Chrome 158.0.8127.108",
+  "fullPage": true,
+  "reducedMotion": "reduce",
+  "shots": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "file": "qa/reports/screenshots/prototype-1440.png",
+      "pageHeight": 7340,
+      "horizontalOverflow": false,
+      "overflowPx": 0,
+      "bytes": 786610
+    },
+    {
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "file": "qa/reports/screenshots/prototype-768.png",
+      "pageHeight": 9359,
+      "horizontalOverflow": false,
+      "overflowPx": 0,
+      "bytes": 528865
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "file": "qa/reports/screenshots/prototype-390.png",
+      "pageHeight": 12561,
+      "horizontalOverflow": false,
+      "overflowPx": 0,
+      "bytes": 490815
+    }
+  ],
+  "summary": {
+    "total": 3,
+    "overflowing": []
+  }
+}

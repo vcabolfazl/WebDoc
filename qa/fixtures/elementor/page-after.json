@@ -1,0 +1,232 @@
+[
+  {
+    "id": "a100001",
+    "elType": "container",
+    "settings": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "content_width": "full",
+      "padding": { "unit": "px", "top": "96", "right": "24", "bottom": "96", "left": "24" }
+    },
+    "elements": [
+      {
+        "id": "a100002",
+        "elType": "container",
+        "settings": { "flex_direction": "column", "width": { "unit": "%", "size": 55 } },
+        "elements": [
+          {
+            "id": "b100001",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "طراحی سایت حرفه‌ای برای کسب‌وکارهای ایرانی",
+              "header_size": "h1",
+              "align": "right",
+              "title_color": "#16181C"
+            },
+            "elements": []
+          },
+          {
+            "id": "b100002",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": { "editor": "<p>از کشف تا پیاده‌سازی المنتور، همراه شما هستیم.</p>" },
+            "elements": []
+          },
+          {
+            "id": "b100003",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "شروع گفت‌وگو",
+              "link": { "url": "#contact", "is_external": "", "nofollow": "" },
+              "background_color": "#1B4F7A"
+            },
+            "elements": []
+          }
+        ]
+      },
+      {
+        "id": "a100003",
+        "elType": "container",
+        "settings": { "flex_direction": "column", "width": { "unit": "%", "size": 45 } },
+        "elements": [
+          {
+            "id": "b100004",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+              "image": { "url": "https://example.test/wp-content/uploads/hero.webp", "id": 10 },
+              "image_size": "full"
+            },
+            "elements": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a200001",
+    "elType": "container",
+    "settings": { "flex_direction": "column", "content_width": "boxed" },
+    "elements": [
+      {
+        "id": "b200001",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": { "title": "خدمات ما", "header_size": "h2", "align": "right" },
+        "elements": []
+      },
+      {
+        "id": "a200002",
+        "elType": "container",
+        "settings": { "flex_direction": "row", "gap": { "column": "24", "row": "24" } },
+        "elements": [
+          {
+            "id": "a200003",
+            "elType": "container",
+            "settings": { "flex_direction": "column" },
+            "elements": [
+              {
+                "id": "b200002",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": { "title": "طراحی رابط", "header_size": "h3" },
+                "elements": []
+              },
+              {
+                "id": "b200003",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": { "editor": "<p>رابط کاربری راست‌به‌چپ و دسترس‌پذیر.</p>" },
+                "elements": []
+              }
+            ]
+          },
+          {
+            "id": "a200004",
+            "elType": "container",
+            "settings": { "flex_direction": "column" },
+            "elements": [
+              {
+                "id": "b200004",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": { "title": "توسعهٔ وردپرس", "header_size": "h3" },
+                "elements": []
+              },
+              {
+                "id": "b200005",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": { "editor": "<p>پیاده‌سازی سبک با ویجت‌های بومی المنتور.</p>" },
+                "elements": []
+              }
+            ]
+          },
+          {
+            "id": "a200005",
+            "elType": "container",
+            "settings": { "flex_direction": "column" },
+            "elements": [
+              {
+                "id": "b200006",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": { "title": "بهینه‌سازی سرعت", "header_size": "h3" },
+                "elements": []
+              },
+              {
+                "id": "b200007",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": { "editor": "<p>تصاویر بهینه و حداقل افزونه.</p>" },
+                "elements": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a300001",
+    "elType": "container",
+    "settings": { "flex_direction": "row", "content_width": "boxed" },
+    "elements": [
+      {
+        "id": "b300001",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": { "title": "دربارهٔ ما", "header_size": "h2" },
+        "elements": []
+      },
+      {
+        "id": "b300002",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": { "editor": "<p>تیم ما از سال ۱۳۹۶ در حال ساخت وب‌سایت‌های فارسی است.</p>" },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "a400001",
+    "elType": "container",
+    "settings": { "flex_direction": "column", "content_width": "boxed" },
+    "elements": [
+      {
+        "id": "b400001",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": { "title": "پروژه‌های اخیر", "header_size": "h2", "align": "right" },
+        "elements": []
+      },
+      {
+        "id": "b400002",
+        "elType": "widget",
+        "widgetType": "loop-grid",
+        "settings": {
+          "template_id": "4521",
+          "posts_per_page": 6,
+          "columns": 3,
+          "columns_tablet": 2,
+          "columns_mobile": 1,
+          "posts_post_type": "post"
+        },
+        "elements": []
+      },
+      {
+        "id": "b400003",
+        "elType": "widget",
+        "widgetType": "button",
+        "settings": {
+          "text": "مشاهدهٔ همهٔ پروژه‌ها",
+          "link": { "url": "/projects/", "is_external": "", "nofollow": "" }
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "a500001",
+    "elType": "container",
+    "settings": { "flex_direction": "row", "content_width": "boxed" },
+    "elements": [
+      {
+        "id": "b500001",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": { "title": "پروژهٔ بعدی شما از همین‌جا شروع می‌شود", "header_size": "h2" },
+        "elements": []
+      },
+      {
+        "id": "b500002",
+        "elType": "widget",
+        "widgetType": "button",
+        "settings": { "text": "درخواست مشاوره", "link": { "url": "#contact", "is_external": "", "nofollow": "" } },
+        "elements": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "",
+    "type": "",
+    "industry": "",
+    "summary": "",
+    "languages": [],
+    "direction": "",
+    "status": ""
+  },
+  "stack": {
+    "existingSite": null,
+    "platform": "",
+    "cms": "",
+    "pageBuilder": "",
+    "framework": "",
+    "hosting": "",
+    "accessMethod": ""
+  },
+  "features": [],
+  "brand": {
+    "hasExistingIdentity": null,
+    "hasGuidelines": null
+  },
+  "knowledge": {
+    "clientFacts": [],
+    "confirmedRequirements": [],
+    "researchFindings": [],
+    "agentRecommendations": [],
+    "assumptions": [],
+    "unresolvedQuestions": []
+  },
+  "answers": {},
+  "answersMeta": {}
+}

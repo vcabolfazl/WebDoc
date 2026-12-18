@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>وبداک — آزمایشگاه سیستم طراحی وب‌سایت‌های فارسی</title>
+  <meta name="description" content="برگهٔ مرجع سیستم طراحی وبداک: توکن‌های رنگ و تایپوگرافی فارسی، اجزای رابط راست‌به‌چپ، الگوهای المنتور و شش گیت کیفیت.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f4eee2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231b4f7a'/%3E%3Cpath d='M8 24V14.2C8 9.7 11.6 6 16 6s8 3.7 8 8.2V24h-4.6v-9.4c0-2.1-1.4-3.7-3.4-3.7s-3.4 1.6-3.4 3.7V24H8Z' fill='%23fbf8f1'/%3E%3Ccircle cx='16' cy='21.4' r='2.1' fill='%23a8401c'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/Vazirmatn-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+  <!-- ===================== سربرگ ===================== -->
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="وبداک — بازگشت به آغاز صفحه">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect class="mark-tile" width="32" height="32" rx="9"/>
+          <path class="mark-arch" d="M8 24V14.2C8 9.7 11.6 6 16 6s8 3.7 8 8.2V24h-4.6v-9.4c0-2.1-1.4-3.7-3.4-3.7s-3.4 1.6-3.4 3.7V24H8Z"/>
+          <circle class="mark-dot" cx="16" cy="21.4" r="2.1"/>
+        </svg>
+        <span class="brand__name">وبداک</span>
+        <span class="brand__sub">آزمایشگاه سیستم طراحی</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span>فهرست</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="ناوبری اصلی">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#foundations">پایه‌ها</a></li>
+          <li><a class="site-nav__link" href="#components">اجزا</a></li>
+          <li><a class="site-nav__link" href="#patterns">الگوها</a></li>
+          <li><a class="site-nav__link" href="#elementor-note">المنتور</a></li>
+          <li><a class="site-nav__link" href="#quality">کیفیت</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ===================== قهرمان ===================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> نسخهٔ ۰.۱ — برگهٔ مرجع پیش‌نمونه</p>
+          <h1 class="hero__title" id="hero-title">آزمایشگاه <span class="hero__accent">سیستم طراحی</span> برای وب‌سایت‌های فارسی</h1>
+          <p class="hero__lead">این برگه نقطهٔ آغاز بصری وبداک است: توکن‌ها، اجزا و الگوهای راست‌به‌چپ که پیش از هر پروژهٔ وردپرسی، در مرورگر واقعی سنجیده می‌شوند و سپس با ویجت‌های بومی المنتور بازسازی می‌شوند.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#components">
+              دیدن اجزای رابط
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--secondary" href="#foundations">مبانی بصری</a>
+          </div>
+          <dl class="hero__meta">
+            <div>
+              <dt>زبان و جهت</dt>
+              <dd>فارسی، راست‌به‌چپ</dd>
+            </div>
+            <div>
+              <dt>مقصد پیاده‌سازی</dt>
+              <dd>وردپرس + المنتور</dd>
+            </div>
+            <div>
+              <dt>استاندارد کیفیت</dt>
+              <dd>WCAG 2.2 AA</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="specimen">
+            <div class="specimen__top">
+              <span>برگهٔ نمونهٔ قلم</span>
+              <span class="specimen__num">۰۱</span>
+            </div>
+            <div class="specimen__glyph">آ</div>
+            <div class="specimen__bars">
+              <span class="specimen__bar specimen__bar--a"></span>
+              <span class="specimen__bar specimen__bar--b"></span>
+              <span class="specimen__bar specimen__bar--c"></span>
+            </div>
+            <div class="specimen__row">
+              <span>وزن ۸۰۰</span>
+              <span>اندازهٔ نمایشی</span>
+              <span>خط ۱.۲</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ۰۱ پایه‌ها ===================== -->
+    <section class="section" id="foundations" aria-labelledby="foundations-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="section__index" aria-hidden="true">۰۱</span>
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> مبانی بصری</p>
+            <h2 class="section__title" id="foundations-title">پایه‌هایی که همه‌چیز از آن‌ها ساخته می‌شود</h2>
+            <p class="section__lead">پالت گرم کاغذی با لاجورد و سفال، قلم وزیرمتن و مقیاس‌های مشخص؛ هر مقدار فقط یک‌بار در توکن‌ها تعریف می‌شود تا تغییر آن در کل صفحه جاری شود.</p>
+          </div>
+        </header>
+
+        <div class="subhead">
+          <h3 class="subhead__title">پالت رنگ</h3>
+          <p class="subhead__hint">همهٔ جفت‌های متن با کنتراست حداقل ۴.۵:۱ و مرزهای رابط با حداقل ۳:۱ آزموده شده‌اند.</p>
+        </div>
+
+        <div class="swatch-grid">
+          <article class="swatch">
+            <div class="swatch__chip swatch__chip--ink"></div>
+            <div class="swatch__body">
+              <h4 class="swatch__name">جوهر</h4>
+              <code dir="ltr">--color-ink · #16181c</code>
+              <p class="swatch__use">متن اصلی و تیترها</p>
+            </div>
+          </article>
+          <article class="swatch">
+            <div class="swatch__chip swatch__chip--primary"></div>
+            <div class="swatch__body">
+              <h4 class="swatch__name">لاجورد</h4>
+              <code dir="ltr">--color-primary · #1b4f7a</code>
+              <p class="swatch__use">پیوندها و کنش اصلی</p>
+            </div>
+          </article>
+          <article class="swatch">
+            <div class="swatch__chip swatch__chip--accent"></div>
+            <div class="swatch__body">
+              <h4 class="swatch__name">سفال</h4>
+              <code dir="ltr">--color-accent · #a8401c</code>
+              <p class="swatch__use">تأکید و نشانه‌ها</p>
+            </div>
+          </article>
+          <article class="swatch">
+            <div class="swatch__chip swatch__chip--bg"></div>
+            <div class="swatch__body">
+              <h4 class="swatch__name">کاغذ</h4>
+              <code dir="ltr">--color-bg · #f4eee2</code>
+              <p class="swatch__use">پس‌زمینهٔ صفحه</p>
+            </div>
+          </article>
+          <article class="swatch">
+            <div class="swatch__chip swatch__chip--surface"></div>
+            <div class="swatch__body">
+              <h4 class="swatch__name">سطح</h4>
+              <code dir="ltr">--color-surface · #fbf8f1</code>
+              <p class="swatch__use">پنل‌ها و کارت‌ها</p>
+            </div>
+          </article>
+          <article class="swatch">
+            <div class="swatch__chip swatch__chip--alt"></div>
+            <div class="swatch__body">
+              <h4 class="swatch__name">سطح مکمل</h4>
+              <code dir="ltr">--color-surface-alt · #ece4d4</code>
+              <p class="swatch__use">حالت‌های خنثی و فشرده</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="subhead">
+          <h3 class="subhead__title">مقیاس تایپوگرافی</h3>
+          <p class="subhead__hint">یک خانوادهٔ متغیر، وزن‌های ۴۰۰ تا ۸۰۰ و ارتفاع خط سخاوتمند برای فارسی.</p>
+        </div>
+
+        <div class="type-spec">
+          <div class="type-row">
+            <div class="type-row__meta">
+              <span class="type-row__role">نمایشی</span>
+              <code dir="ltr">--text-display · 800</code>
+            </div>
+            <p class="type-row__sample type-sample--display">طراحی خوب دیده نمی‌شود</p>
+          </div>
+          <div class="type-row">
+            <div class="type-row__meta">
+              <span class="type-row__role">تیتر بخش</span>
+              <code dir="ltr">--text-2xl · 800</code>
+            </div>
+            <p class="type-row__sample type-sample--h2">هر بخش یک پیام روشن دارد</p>
+          </div>
+          <div class="type-row">
+            <div class="type-row__meta">
+              <span class="type-row__role">تیتر فرعی</span>
+              <code dir="ltr">--text-xl · 700</code>
+            </div>
+            <p class="type-row__sample type-sample--h3">سلسله‌مراتب با وزن و اندازه ساخته می‌شود</p>
+          </div>
+          <div class="type-row">
+            <div class="type-row__meta">
+              <span class="type-row__role">متن بدنه</span>
+              <code dir="ltr">--text-base · 400</code>
+            </div>
+            <p class="type-row__sample type-sample--body">متن فارسی برای خوانایی به ارتفاع خط حدود ۱٫۸۵ برابر نیاز دارد. از ایتالیک و فاصلهٔ حروف پرهیز می‌کنیم و واژه‌های مرکب را با نیم‌فاصله می‌نویسیم: می‌شود، کتاب‌ها، نرم‌افزار.</p>
+          </div>
+          <div class="type-row">
+            <div class="type-row__meta">
+              <span class="type-row__role">توضیح و کد</span>
+              <code dir="ltr">--text-xs · --font-mono</code>
+            </div>
+            <p class="type-row__sample type-sample--caption">نام توکن‌ها و کدهای لاتین با <code dir="ltr">dir="ltr"</code> جدا می‌شوند تا در متن راست‌به‌چپ به‌هم نریزند.</p>
+          </div>
+        </div>
+
+        <div class="subhead">
+          <h3 class="subhead__title">فاصله، گوشه و سایه</h3>
+          <p class="subhead__hint">مقیاس ۴ پیکسلی، شعاع‌های محدود و دو سطح سایه؛ نه بیشتر.</p>
+        </div>
+
+        <div class="token-grid">
+          <article class="token-card">
+            <h4 class="token-card__title">مقیاس فاصله</h4>
+            <div class="space-list">
+              <div class="space-row"><code dir="ltr">--space-1</code><span class="space-bar space-bar--1"></span></div>
+              <div class="space-row"><code dir="ltr">--space-2</code><span class="space-bar space-bar--2"></span></div>
+              <div class="space-row"><code dir="ltr">--space-3</code><span class="space-bar space-bar--3"></span></div>
+              <div class="space-row"><code dir="ltr">--space-4</code><span class="space-bar space-bar--4"></span></div>
+              <div class="space-row"><code dir="ltr">--space-5</code><span class="space-bar space-bar--5"></span></div>
+              <div class="space-row"><code dir="ltr">--space-6</code><span class="space-bar space-bar--6"></span></div>
+              <div class="space-row"><code dir="ltr">--space-7</code><span class="space-bar space-bar--7"></span></div>
+              <div class="space-row"><code dir="ltr">--space-8</code><span class="space-bar space-bar--8"></span></div>
+            </div>
+          </article>
+
+          <article class="token-card">
+            <h4 class="token-card__title">شعاع گوشه</h4>
+            <div class="shape-row">
+              <div class="shape-item">
+                <span class="radius-tile radius-tile--sm"></span>
+                <code dir="ltr">--radius-sm</code>
+              </div>
+              <div class="shape-item">
+                <span class="radius-tile radius-tile--md"></span>
+                <code dir="ltr">--radius-md</code>
+              </div>
+              <div class="shape-item">
+                <span class="radius-tile radius-tile--lg"></span>
+                <code dir="ltr">--radius-lg</code>
+              </div>
+              <div class="shape-item">
+                <span class="radius-tile radius-tile--pill"></span>
+                <code dir="ltr">--radius-pill</code>
+              </div>
+            </div>
+          </article>
+
+          <article class="token-card">
+            <h4 class="token-card__title">ارتفاع و سایه</h4>
+            <div class="shape-row">
+              <div class="shape-item">
+                <span class="shadow-tile shadow-tile--sm"></span>
+                <code dir="ltr">--shadow-sm</code>
+              </div>
+              <div class="shape-item">
+                <span class="shadow-tile shadow-tile--md"></span>
+                <code dir="ltr">--shadow-md</code>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ۰۲ اجزا ===================== -->
+    <section class="section section--surface" id="components" aria-labelledby="components-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="section__index" aria-hidden="true">۰۲</span>
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> اجزای رابط</p>
+            <h2 class="section__title" id="components-title">اجزایی که در مرورگر واقعی کار می‌کنند</h2>
+            <p class="section__lead">دکمه‌ها، فرم، تب‌ها و آکاردئون با وضعیت‌های واقعی فوکوس، خطا و موفقیت؛ همان رفتارهایی که بعداً باید در المنتور بازسازی شوند.</p>
+          </div>
+        </header>
+
+        <div class="blocks">
+          <!-- بلوک ۱: دکمه‌ها و نشانه‌ها -->
+          <div class="block">
+            <div class="block__head">
+              <h3 class="block__title">دکمه‌ها و نشانه‌ها</h3>
+              <p class="block__hint">سه سطح کنش، یک دکمهٔ آیکونی، حالت غیرفعال واقعی و برچسب‌های وضعیت.</p>
+            </div>
+            <div class="block-grid">
+              <div class="panel col-7">
+                <div class="btn-row">
+                  <button class="btn btn--primary" type="button">شروع پروژه</button>
+                  <button class="btn btn--secondary" type="button">مشاهدهٔ نمونه</button>
+                  <button class="btn btn--ghost" type="button">راهنما</button>
+                  <button class="btn btn--icon" type="button" aria-label="افزودن مورد جدید">
+                    <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  </button>
+                  <button class="btn btn--primary" type="button" disabled>در حال آماده‌سازی</button>
+                </div>
+                <p class="panel-note">حلقهٔ فوکوس فقط با <code dir="ltr">:focus-visible</code> نمایش داده می‌شود؛ دکمهٔ غیرفعال از ویژگی واقعی <code dir="ltr">disabled</code> استفاده می‌کند و با کیبورد قابل فوکوس نیست.</p>
+              </div>
+
+              <div class="panel col-5">
+                <div class="tag-row">
+                  <span class="tag tag--primary">فارسی و راست‌به‌چپ</span>
+                  <span class="tag tag--accent">WCAG 2.2 AA</span>
+                  <span class="tag">توکن‌محور</span>
+                  <span class="tag tag--outline">المنتور</span>
+                </div>
+                <div class="callout">
+                  <svg class="callout__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5M12 8h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  <div>
+                    <p class="callout__title">نکتهٔ راست‌به‌چپ</p>
+                    <p class="callout__text">جهت پیکان‌ها و آیکون‌ها را قرینه کنید، اما نام توکن‌ها و نشانی ایمیل را با <code dir="ltr">dir="ltr"</code> جدا نگه دارید.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- بلوک ۲: تب‌ها و پرسش‌ها -->
+          <div class="block">
+            <div class="block__head">
+              <h3 class="block__title">تب‌ها و پرسش‌های متداول</h3>
+              <p class="block__hint">تب‌ها با کلیدهای جهت‌دار در RTL و آکاردئون بومی <code dir="ltr">&lt;details&gt;</code>.</p>
+            </div>
+            <div class="block-grid">
+              <div class="panel col-7">
+                <div class="tabs" data-tabs>
+                  <div class="tabs__list" role="tablist" aria-label="قواعد نمونهٔ طراحی">
+                    <button class="tabs__tab" type="button" role="tab" id="tab-type" aria-controls="panel-type" aria-selected="true">تایپوگرافی</button>
+                    <button class="tabs__tab" type="button" role="tab" id="tab-space" aria-controls="panel-space" aria-selected="false" tabindex="-1">فاصله‌گذاری</button>
+                    <button class="tabs__tab" type="button" role="tab" id="tab-motion" aria-controls="panel-motion" aria-selected="false" tabindex="-1">حرکت</button>
+                  </div>
+                  <div class="tabs__panel" role="tabpanel" id="panel-type" aria-labelledby="tab-type" tabindex="0">
+                    <ul class="check-list">
+                      <li><strong>بدون ایتالیک و فاصلهٔ حروف:</strong> سلسله‌مراتب فارسی را با وزن، اندازه و ارتفاع خط بسازید.</li>
+                      <li><strong>ارتفاع خط سخاوتمند:</strong> متن بدنه حدود ۱٫۸۵ برابر اندازهٔ قلم؛ تیترها بین ۱٫۲ تا ۱٫۴۵.</li>
+                      <li><strong>نیم‌فاصله (ZWNJ):</strong> در واژه‌هایی مثل «می‌شود»، «کتاب‌ها» و «نرم‌افزار» از فاصلهٔ کامل استفاده نکنید.</li>
+                    </ul>
+                  </div>
+                  <div class="tabs__panel" role="tabpanel" id="panel-space" aria-labelledby="tab-space" tabindex="0" hidden>
+                    <ul class="check-list">
+                      <li><strong>مقیاس ۴ پیکسلی:</strong> همهٔ فاصله‌ها از ۴، ۸، ۱۲، ۱۶، ۲۴، ۳۲، ۴۸ و ۶۴ پیکسل می‌آیند.</li>
+                      <li><strong>ریتم بخش‌ها:</strong> فاصلهٔ عمودی با <code dir="ltr">clamp()</code> نسبت به عرض صفحه تنظیم می‌شود، نه با اعداد پراکنده.</li>
+                      <li><strong>شکل و عمق:</strong> شعاع، سایه و لایه‌بندی فقط از توکن‌ها خوانده می‌شوند.</li>
+                    </ul>
+                  </div>
+                  <div class="tabs__panel" role="tabpanel" id="panel-motion" aria-labelledby="tab-motion" tabindex="0" hidden>
+                    <ul class="check-list">
+                      <li><strong>کوتاه و هدفمند:</strong> ریزحرکت‌ها بین ۱۴۰ تا ۵۶۰ میلی‌ثانیه با منحنی ملایم <code dir="ltr">--ease-out</code>.</li>
+                      <li><strong>احترام به انتخاب کاربر:</strong> با <code dir="ltr">prefers-reduced-motion: reduce</code> همهٔ حرکت‌های تزئینی متوقف می‌شوند.</li>
+                      <li><strong>بدون جابه‌جایی محتوا:</strong> حرکت فقط بازخورد می‌دهد و هیچ عنصری را پنهان نمی‌کند.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="panel col-5">
+                <div class="accordion">
+                  <details class="accordion__item" name="faq" open>
+                    <summary>چرا اول پیش‌نمونهٔ محلی؟</summary>
+                    <div class="accordion__body">چون تغییر طراحی در HTML و CSS سریع‌تر و ارزان‌تر از المنتور است؛ نتیجهٔ تأییدشده الگوی دقیق پیاده‌سازی می‌شود.</div>
+                  </details>
+                  <details class="accordion__item" name="faq">
+                    <summary>المنتور چه زمانی وارد می‌شود؟</summary>
+                    <div class="accordion__body">پس از تأیید کامل برگهٔ پیش‌نمونه؛ سپس هر بخش یکی‌یکی با ویجت‌های بومی ساخته، ذخیره و با ابزارهای QA بررسی می‌شود.</div>
+                  </details>
+                  <details class="accordion__item" name="faq">
+                    <summary>آیا این برگه خودِ سایت است؟</summary>
+                    <div class="accordion__body">نه؛ این برگه یک آزمایشگاه و فیکسچر برای سنجش توکن‌ها و ابزارهای QA است و به‌عنوان مرجع بصری پروژه‌های بعدی استفاده می‌شود.</div>
+                  </details>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- بلوک ۳: فرم -->
+          <div class="block">
+            <div class="block__head">
+              <h3 class="block__title">فرم نمونه</h3>
+              <p class="block__hint">اعتبارسنجی سمت کاربر با پیام‌های درون‌خطی و ناحیهٔ وضعیت زنده؛ این فرم اطلاعاتی ارسال نمی‌کند.</p>
+            </div>
+            <div class="panel">
+              <form class="form-grid" data-form novalidate>
+                <div class="field">
+                  <label class="field__label" for="name">نام و نام خانوادگی <span class="field__req" aria-hidden="true">*</span></label>
+                  <input class="field__control" id="name" name="name" type="text" autocomplete="name" placeholder="مثلاً: سارا محمدی" required aria-describedby="name-error">
+                  <p class="field__error" id="name-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="email">نشانی ایمیل <span class="field__req" aria-hidden="true">*</span></label>
+                  <input class="field__control" id="email" name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" placeholder="name@example.com" required aria-describedby="email-error">
+                  <p class="field__error" id="email-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="project">نوع پروژه <span class="field__req" aria-hidden="true">*</span></label>
+                  <select class="field__control" id="project" name="project" required aria-describedby="project-error">
+                    <option value="" disabled selected>انتخاب کنید…</option>
+                    <option value="corporate">سایت شرکتی</option>
+                    <option value="shop">فروشگاه اینترنتی</option>
+                    <option value="media">وبلاگ یا رسانه</option>
+                    <option value="other">سایر</option>
+                  </select>
+                  <p class="field__error" id="project-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="timeline">بازهٔ زمانی تقریبی</label>
+                  <select class="field__control" id="timeline" name="timeline">
+                    <option value="flexible">انعطاف‌پذیر</option>
+                    <option value="1-2m">یک تا دو ماه</option>
+                    <option value="3m+">بیش از سه ماه</option>
+                  </select>
+                  <p class="field__hint">اختیاری؛ به برنامه‌ریزی فازها کمک می‌کند.</p>
+                </div>
+                <div class="field field--full">
+                  <label class="field__label" for="message">توضیح کوتاه پروژه <span class="field__req" aria-hidden="true">*</span></label>
+                  <textarea class="field__control" id="message" name="message" rows="4" placeholder="هدف سایت، مخاطب اصلی و بخش‌های ضروری را در چند جمله بنویسید." required aria-describedby="message-hint message-error"></textarea>
+                  <p class="field__hint" id="message-hint">حداقل ۱۰ نویسه؛ جزئیات بیشتر را در جلسهٔ کشف تکمیل می‌کنیم.</p>
+                  <p class="field__error" id="message-error" hidden></p>
+                </div>
+                <div class="field--full form__actions">
+                  <button class="btn btn--primary" type="submit">بررسی فرم نمونه</button>
+                  <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ۰۳ الگوها ===================== -->
+    <section class="section" id="patterns" aria-labelledby="patterns-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="section__index" aria-hidden="true">۰۳</span>
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> الگوها</p>
+            <h2 class="section__title" id="patterns-title">از برگهٔ نمونه تا صفحهٔ واقعی</h2>
+            <p class="section__lead">این کارت‌ها نمونه‌ای از الگوهای تکرارشونده‌اند؛ در المنتور هر کدام یک‌بار ساخته می‌شوند و داده‌های واقعی سایت را نمایش می‌دهند.</p>
+          </div>
+        </header>
+
+        <div class="card-grid">
+          <article class="card" data-reveal>
+            <svg class="card__cover" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              <rect width="320" height="180" class="art-fill-primary-soft"/>
+              <path d="M160 30c46 28 74 66 74 112v38H86v-38c0-46 28-84 74-112Z" class="art-fill-primary"/>
+              <path d="M160 64c27 19 44 44 44 76v40h-88v-40c0-32 17-57 44-76Z" class="art-fill-accent-soft"/>
+              <circle cx="160" cy="122" r="20" class="art-fill-accent"/>
+            </svg>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="tag tag--primary">کارت نوشته</span>
+              </div>
+              <h3 class="card__title">Loop Item برای آرشیو</h3>
+              <p class="card__text">کارت مقاله یک‌بار به‌عنوان قالب ساخته می‌شود و Loop Grid آن را برای نوشته‌های واقعی وردپرس تکرار می‌کند.</p>
+              <ul class="card__specs">
+                <li>ویجت: Loop Grid + Loop Item</li>
+                <li>داده: عنوان، دسته، تصویر شاخص</li>
+              </ul>
+              <a class="card__link" href="#elementor-note">
+                راهنمای معماری المنتور
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <svg class="card__cover" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              <rect width="320" height="180" class="art-fill-accent-soft"/>
+              <circle cx="248" cy="62" r="42" class="art-fill-primary"/>
+              <circle cx="248" cy="62" r="18" class="art-fill-accent"/>
+              <rect x="36" y="52" width="132" height="14" rx="7" class="art-fill-ink"/>
+              <rect x="36" y="78" width="96" height="10" rx="5" class="art-fill-ink"/>
+              <rect x="36" y="98" width="112" height="10" rx="5" class="art-fill-ink"/>
+              <rect x="36" y="128" width="86" height="26" rx="8" class="art-fill-primary"/>
+              <rect x="132" y="128" width="56" height="26" rx="8" class="art-fill-surface art-stroke-line" stroke-width="1.5"/>
+            </svg>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="tag tag--accent">قهرمان</span>
+              </div>
+              <h3 class="card__title">بخش قهرمانِ صفحه</h3>
+              <p class="card__text">تیتر اصلی، متن کوتاه و دو کنش؛ با تصویر محلی و سبک تا LCP پایین بماند و پیام در یک نگاه روشن باشد.</p>
+              <ul class="card__specs">
+                <li>ساختار: Container + Atomic Heading/Text/Button</li>
+                <li>کارایی: تصویر محلی بهینه، بدون اسلایدر سنگین</li>
+              </ul>
+              <a class="card__link" href="#elementor-note">
+                راهنمای معماری المنتور
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <svg class="card__cover" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              <rect width="320" height="180" class="art-fill-alt"/>
+              <circle cx="60" cy="46" r="26" class="art-fill-accent-soft"/>
+              <rect x="78" y="24" width="164" height="132" rx="16" class="art-fill-surface art-stroke-line" stroke-width="1.5"/>
+              <rect x="96" y="44" width="70" height="12" rx="6" class="art-fill-primary"/>
+              <rect x="96" y="68" width="128" height="22" rx="6" class="art-fill-primary-soft art-stroke-primary" stroke-width="1.5"/>
+              <rect x="96" y="98" width="128" height="22" rx="6" class="art-fill-primary-soft art-stroke-primary" stroke-width="1.5"/>
+              <rect x="96" y="128" width="64" height="18" rx="6" class="art-fill-accent"/>
+            </svg>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="tag">فرم و اعتبارسنجی</span>
+              </div>
+              <h3 class="card__title">فرم تماس المنتور</h3>
+              <p class="card__text">برچسب‌های پایدار، پیام خطای درون‌خطی و اعلام موفقیت با ناحیهٔ وضعیت؛ بدون اتکا به رنگ به‌تنهایی.</p>
+              <ul class="card__specs">
+                <li>ویجت: Form (Pro) یا ویجت بومی موجود</li>
+                <li>دسترس‌پذیری: برچسب، خطا، فوکوس مشخص</li>
+              </ul>
+              <a class="card__link" href="#elementor-note">
+                راهنمای معماری المنتور
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== یادداشت المنتور (نوار تیره) ===================== -->
+    <section class="section section--ink" id="elementor-note" aria-labelledby="elementor-note-title">
+      <div class="container note-grid">
+        <div>
+          <p class="eyebrow eyebrow--on-ink"><span class="eyebrow__dot" aria-hidden="true"></span> مسیر پیاده‌سازی</p>
+          <h2 class="note__title" id="elementor-note-title">از این برگه تا المنتور؛ <span class="note__accent">بدون HTML چسبان</span></h2>
+          <p class="note__lead">این برگه فقط مرجع بصری است. در مرحلهٔ بعد هر بخش با ویجت‌های بومی المنتور بازسازی می‌شود تا مشتری بتواند متن، تصویر، رنگ و فاصله‌ها را خودش ویرایش کند.</p>
+
+          <ol class="step-list">
+            <li>
+              <span class="step-list__num" aria-hidden="true">۱</span>
+              <div>
+                <h3 class="step-list__title">کشف نسخه و ویجت‌ها</h3>
+                <p>نسخهٔ وردپرس، المنتور و Elementor Pro، فعال‌بودن Atomic Elements، قالب فعال و ویجت‌های در دسترس روی سایت زنده بررسی می‌شود.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-list__num" aria-hidden="true">۲</span>
+              <div>
+                <h3 class="step-list__title">ساخت بخش‌به‌بخش</h3>
+                <p>هر بخش با Container و ویجت‌های بومی ساخته می‌شود؛ کارت‌های تکرارشونده با Loop Grid و Loop Item و محتوای واقعی وردپرس نمایش داده می‌شوند.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-list__num" aria-hidden="true">۳</span>
+              <div>
+                <h3 class="step-list__title">ذخیره و تأیید هر بخش</h3>
+                <p>پس از هر بخش، صفحه به‌صورت پیش‌نویس ذخیره و ذخیره‌شدن آن بررسی می‌شود؛ سپس تفاوت ساختار المنتور پیش و پس از تغییر ثبت می‌شود.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="spec-panel" aria-label="خلاصهٔ قواعد پیاده‌سازی المنتور">
+          <p class="spec-panel__label">برگهٔ مشخصات</p>
+          <dl class="spec-list">
+            <div>
+              <dt>اولویت</dt>
+              <dd>Atomic Elements و ویجت‌های بومی</dd>
+            </div>
+            <div>
+              <dt>محتوای تکرارشونده</dt>
+              <dd>Loop Grid + Loop Item با دادهٔ واقعی</dd>
+            </div>
+            <div>
+              <dt>ویرایش‌پذیری</dt>
+              <dd>کنترل‌های المنتور؛ CSS محدود به selector</dd>
+            </div>
+            <div>
+              <dt>ترتیب ذخیره</dt>
+              <dd>ساخت بخش ← پیش‌نویس ← تأیید ذخیره ← بخش بعد</dd>
+            </div>
+            <div>
+              <dt>سند تغییرات</dt>
+              <dd>elementor-structural-diff پیش و پس از هر ذخیره</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== ۰۴ کیفیت ===================== -->
+    <section class="section" id="quality" aria-labelledby="quality-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="section__index" aria-hidden="true">۰۴</span>
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> ارزیابی</p>
+            <h2 class="section__title" id="quality-title">شش گیت کیفیت، پیش از هر تحویل</h2>
+            <p class="section__lead">هر بخش و هر صفحه باید از این گیت‌ها عبور کند. اگر شاهدی ثبت نشده باشد، نتیجه «تأییدنشده» است، نه قبول.</p>
+          </div>
+        </header>
+
+        <div class="gate-grid">
+          <article class="gate-card" data-reveal>
+            <span class="gate-card__letter" dir="ltr" aria-hidden="true">A</span>
+            <div>
+              <h3 class="gate-card__title">کارکرد</h3>
+              <span class="gate-card__sub">Functionality</span>
+              <p class="gate-card__text">هیچ لینک، فرم یا جریان اصلی نباید شکسته باشد؛ سناریوی تعاملی در مرورگر واقعی اجرا و ثبت می‌شود.</p>
+            </div>
+          </article>
+          <article class="gate-card" data-reveal>
+            <span class="gate-card__letter" dir="ltr" aria-hidden="true">B</span>
+            <div>
+              <h3 class="gate-card__title">دسترس‌پذیری</h3>
+              <span class="gate-card__sub">Accessibility</span>
+              <p class="gate-card__text">axe و بررسی دستی کیبورد، فوکوس، کنتراست و حرکت؛ حداقل WCAG 2.2 AA بدون نقض serious یا critical.</p>
+            </div>
+          </article>
+          <article class="gate-card" data-reveal>
+            <span class="gate-card__letter" dir="ltr" aria-hidden="true">C</span>
+            <div>
+              <h3 class="gate-card__title">رفتار واکنش‌گرا</h3>
+              <span class="gate-card__sub">Responsive</span>
+              <p class="gate-card__text">چیدمان در ۱۴۴۰، ۷۶۸ و ۳۹۰ پیکسل بدون سرریز افقی و با کنترل‌های قابل‌لمس بررسی می‌شود.</p>
+            </div>
+          </article>
+          <article class="gate-card" data-reveal>
+            <span class="gate-card__letter" dir="ltr" aria-hidden="true">D</span>
+            <div>
+              <h3 class="gate-card__title">یکپارچگی فنی</h3>
+              <span class="gate-card__sub">Technical Integrity</span>
+              <p class="gate-card__text">بدون خطای کنسول، درخواست ناموفق یا توکن تعریف‌نشده؛ بودجهٔ حجم و ساختار معنایی رعایت می‌شود.</p>
+            </div>
+          </article>
+          <article class="gate-card gate-card--accent" data-reveal>
+            <span class="gate-card__letter" dir="ltr" aria-hidden="true">E</span>
+            <div>
+              <h3 class="gate-card__title">ویرایش‌پذیری المنتور</h3>
+              <span class="gate-card__sub">Elementor Editability</span>
+              <p class="gate-card__text">متن، تصویر، رنگ و فاصله باید از پنل المنتور قابل ویرایش باشد؛ شاهد ویرایش‌پذیری روی سایت زنده ثبت می‌شود.</p>
+              <p class="gate-card__tag"><span class="tag tag--accent">ویژهٔ صفحهٔ المنتور</span></p>
+            </div>
+          </article>
+          <article class="gate-card" data-reveal>
+            <span class="gate-card__letter" dir="ltr" aria-hidden="true">F</span>
+            <div>
+              <h3 class="gate-card__title">کارایی</h3>
+              <span class="gate-card__sub">Performance</span>
+              <p class="gate-card__text">LCP حداکثر ۲٫۵ ثانیه، CLS حداکثر ۰٫۱ و رعایت بودجهٔ فایل‌ها در آزمایشگاه؛ دادهٔ میدانی CWV جدا و با منبع معتبر گزارش می‌شود.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="quality-note" data-reveal><strong>این کارت‌ها ادعای قبولی نیستند.</strong> نتیجهٔ واقعی هر اجرا فقط از <code dir="ltr">qa/scripts/gate.mjs</code> و گزارش‌های ذخیره‌شده در <code dir="ltr">qa/reports/</code> خوانده می‌شود؛ اگر شاهدی موجود نباشد، وضعیت «تأییدنشده» ثبت می‌شود.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== پابرگ ===================== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect class="mark-tile" width="32" height="32" rx="9"/>
+          <path class="mark-arch" d="M8 24V14.2C8 9.7 11.6 6 16 6s8 3.7 8 8.2V24h-4.6v-9.4c0-2.1-1.4-3.7-3.4-3.7s-3.4 1.6-3.4 3.7V24H8Z"/>
+          <circle class="mark-dot" cx="16" cy="21.4" r="2.1"/>
+        </svg>
+        <div>
+          <p class="site-footer__name">وبداک</p>
+          <p class="site-footer__desc">آزمایشگاه سیستم طراحی و کیفیت وب‌سایت‌های فارسی</p>
+        </div>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="ناوبری پایانی">
+        <ul>
+          <li><a href="#foundations">پایه‌ها</a></li>
+          <li><a href="#components">اجزا</a></li>
+          <li><a href="#patterns">الگوها</a></li>
+          <li><a href="#elementor-note">المنتور</a></li>
+          <li><a href="#quality">کیفیت</a></li>
+          <li><a href="#top">بازگشت به بالا</a></li>
+        </ul>
+      </nav>
+
+      <p class="site-footer__copy">نسخهٔ ۰.۱ — برگهٔ مرجع پیش‌نمونه | ساخته‌شده با HTML، CSS و JS بدون وابستگی خارجی | فونت وزیرمتن با مجوز OFL 1.1</p>
+    </div>
+  </footer>
+</body>
+</html>

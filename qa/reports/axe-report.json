@@ -1,0 +1,143 @@
+{
+  "tool": "axe-audit",
+  "generatedAt": "2026-12-18T12:38:03.038Z",
+  "target": "prototype/index.html",
+  "engine": "Chrome 158.0.8127.108",
+  "axeVersion": "4.14.1",
+  "standards": [
+    "WCAG 2.0 A/AA",
+    "WCAG 2.1 A/AA",
+    "WCAG 2.2 A/AA",
+    "axe best-practice"
+  ],
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "violations": 0,
+      "byImpact": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      },
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 13,
+          "targets": [
+            [
+              ".hero__copy > .eyebrow"
+            ],
+            [
+              "#hero-title"
+            ],
+            [
+              ".hero__accent"
+            ],
+            [
+              ".hero__lead"
+            ],
+            [
+              ".btn--primary.btn[href$=\"#components\"]"
+            ]
+          ]
+        }
+      ],
+      "passes": 50,
+      "details": []
+    },
+    {
+      "viewport": "tablet",
+      "width": 768,
+      "violations": 0,
+      "byImpact": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      },
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12,
+          "targets": [
+            [
+              ".hero__copy > .eyebrow"
+            ],
+            [
+              "#hero-title"
+            ],
+            [
+              ".hero__lead"
+            ],
+            [
+              ".btn--primary.btn[href$=\"#components\"]"
+            ],
+            [
+              ".hero__meta > div:nth-child(1) > dt"
+            ]
+          ]
+        }
+      ],
+      "passes": 50,
+      "details": []
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "violations": 0,
+      "byImpact": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0
+      },
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12,
+          "targets": [
+            [
+              ".hero__copy > .eyebrow"
+            ],
+            [
+              "#hero-title"
+            ],
+            [
+              ".hero__lead"
+            ],
+            [
+              ".btn--primary.btn[href$=\"#components\"]"
+            ],
+            [
+              ".hero__meta > div:nth-child(1) > dt"
+            ]
+          ]
+        }
+      ],
+      "passes": 50,
+      "details": []
+    }
+  ],
+  "violations": [],
+  "summary": {
+    "ruleViolations": 0,
+    "affectedNodes": 0,
+    "byImpact": {
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0
+    },
+    "seriousOrCritical": 0,
+    "blocking": false,
+    "incompleteRules": 1
+  }
+}

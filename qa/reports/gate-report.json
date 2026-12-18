@@ -1,0 +1,199 @@
+{
+  "tool": "gate",
+  "generatedAt": "2026-12-18T12:54:34.239Z",
+  "target": "prototype/index.html",
+  "kind": "prototype",
+  "decision": "PASS",
+  "reasons": [
+    "همهٔ گیتها تأیید شدند و امتیاز نهایی به حداقل لازم رسید."
+  ],
+  "score": {
+    "total": 89,
+    "max": 100,
+    "threshold": 85,
+    "quality": "Professional",
+    "valid": true,
+    "byCategory": {
+      "artDirection": {
+        "label": "کارگردانی هنری و خلاقیت",
+        "score": 17,
+        "max": 20
+      },
+      "visualDesign": {
+        "label": "طراحی بصری و ترکیببندی",
+        "score": 18,
+        "max": 20
+      },
+      "uiTypography": {
+        "label": "رابط کاربری و تایپوگرافی",
+        "score": 14,
+        "max": 15
+      },
+      "uxUsability": {
+        "label": "تجربه و کاربردپذیری",
+        "score": 14,
+        "max": 15
+      },
+      "motion": {
+        "label": "حرکت و جزئیات بصری",
+        "score": 8,
+        "max": 10
+      },
+      "responsive": {
+        "label": "طراحی واکنشگرا",
+        "score": 9,
+        "max": 10
+      },
+      "technical": {
+        "label": "کیفیت فنی و کارایی",
+        "score": 9,
+        "max": 10
+      }
+    },
+    "errors": []
+  },
+  "gates": {
+    "A": {
+      "title": "کارکرد (Functionality)",
+      "status": "pass",
+      "reasons": [],
+      "basis": [
+        "بررسیهای خودکار کارکرد (لنگرها، تصاویر، سناریوی تعامل) موفق بودند.",
+        "بازبین اجرای جریانهای اصلی (ناوبری، تبها، فرم) را تأیید کرده است."
+      ]
+    },
+    "B": {
+      "title": "دسترسپذیری (Accessibility)",
+      "status": "pass",
+      "reasons": [],
+      "basis": [
+        "axe (4.14.1): بدون نقض critical/serious؛ 0 moderate و 0 minor.",
+        "axe incomplete rules: 1 (color-contrast)؛ این موارد فقط با تأیید دستی کنتراست در review.json پوشش داده میشوند.",
+        "اندازهٔ همهٔ هدفهای لمسی بررسیشده ≥ ۲۴×۲۴ پیکسل است.",
+        "چکهای دستی کیبورد، نمایانبودن فوکوس و کنتراست تأیید شدهاند و axe incomplete rules: 1 (color-contrast) را پوشش میدهند."
+      ]
+    },
+    "C": {
+      "title": "رفتار واکنشگرا (Responsive)",
+      "status": "pass",
+      "reasons": [],
+      "basis": [
+        "بدون سرریز افقی در همهٔ عرضهای آزمایششده.",
+        "اسکرینشاتهای ۱۴۴۰، ۷۶۸ و ۳۹۰ بدون سرریز ثبت شدهاند.",
+        "بازبینی چشمی چیدمان در سه عرض تأیید شده است."
+      ]
+    },
+    "D": {
+      "title": "یکپارچگی فنی (Technical Integrity)",
+      "status": "pass",
+      "reasons": [],
+      "basis": [
+        "بدون خطای کنسول/صفحه، درخواست ناموفق، شناسهٔ تکراری، فونت ناموفق یا بررسی زمان اجرای پوششدادهنشده.",
+        "design-audit: هر 44 بررسی ساختاری موفق (0 هشدار).",
+        "design-system-audit: 73 توکن تعریفشده، بدون مقدار خام ممنوع.",
+        "بازبین یکپارچگی فنی و سالمبودن داراییها را تأیید کرده است."
+      ]
+    },
+    "E": {
+      "title": "ویرایشپذیری المنتور (Elementor Editability)",
+      "status": "na",
+      "reasons": [
+        "دامنه: پیشنمونهٔ محلی (prototype) — هنوز سند المنتوری برای تأیید ویرایشپذیری وجود ندارد؛ این گیت برای صفحهٔ المنتور الزامی است."
+      ],
+      "basis": []
+    },
+    "F": {
+      "title": "کارایی (Performance)",
+      "status": "pass",
+      "reasons": [],
+      "basis": [
+        "LCP آزمایشگاهی حداکثر 664ms و CLS حداکثر 0 (هدف: ≤2500ms و ≤0.1).",
+        "بودجهٔ حجم فایلها رعایت شده است.",
+        "بازبین تأیید کرده که مشکل کارایی قابلاجتناب معرفی نشده است.",
+        "CWV میدانی: not_verified — دادهٔ میدانی Core Web Vitals ثبت نشده است (اندازهگیری آزمایشگاهی جای دادهٔ میدانی را نمیگیرد)."
+      ]
+    }
+  },
+  "fieldCwv": {
+    "status": "not_verified",
+    "reason": "دادهٔ میدانی Core Web Vitals ثبت نشده است (اندازهگیری آزمایشگاهی جای دادهٔ میدانی را نمیگیرد).",
+    "devices": null
+  },
+  "evidence": {
+    "design": {
+      "file": "qa/reports/design-audit.json",
+      "status": "present",
+      "generatedAt": "2026-12-18T12:37:25.637Z",
+      "target": "prototype/index.html"
+    },
+    "tokens": {
+      "file": "qa/reports/design-system-audit.json",
+      "status": "present",
+      "generatedAt": "2026-12-18T12:37:26.003Z",
+      "target": null
+    },
+    "runtime": {
+      "file": "qa/reports/runtime-audit.json",
+      "status": "present",
+      "generatedAt": "2026-12-18T12:52:36.726Z",
+      "target": "prototype/index.html"
+    },
+    "axe": {
+      "file": "qa/reports/axe-report.json",
+      "status": "present",
+      "generatedAt": "2026-12-18T12:38:03.038Z",
+      "target": "prototype/index.html"
+    },
+    "screenshots": {
+      "file": "qa/reports/screenshot-report.json",
+      "status": "present",
+      "generatedAt": "2026-12-18T12:38:01.985Z",
+      "target": "prototype/index.html"
+    },
+    "review": {
+      "file": "qa/reports/review.json",
+      "status": "present",
+      "generatedAt": "2026-12-18",
+      "target": "prototype/index.html"
+    }
+  },
+  "remediation": {
+    "file": "qa/remediation-map.json",
+    "mappedCount": 0,
+    "unmapped": [],
+    "codesChecked": []
+  },
+  "inputs": {
+    "design": {
+      "file": "qa/reports/design-audit.json",
+      "status": "present",
+      "target": "prototype/index.html"
+    },
+    "tokens": {
+      "file": "qa/reports/design-system-audit.json",
+      "status": "present",
+      "target": null
+    },
+    "runtime": {
+      "file": "qa/reports/runtime-audit.json",
+      "status": "present",
+      "target": "prototype/index.html"
+    },
+    "axe": {
+      "file": "qa/reports/axe-report.json",
+      "status": "present",
+      "target": "prototype/index.html"
+    },
+    "screenshots": {
+      "file": "qa/reports/screenshot-report.json",
+      "status": "present",
+      "target": "prototype/index.html"
+    },
+    "review": {
+      "file": "qa/reports/review.json",
+      "status": "present",
+      "target": "prototype/index.html"
+    }
+  },
+  "notes": "بازبینی چشمی سه اسکرین‌شات ۱۴۴۰/۷۶۸/۳۹۰ انجام شد: چیدمان RTL، سلسله‌مراتب بصری، فرم و نوار تیره سالم و بدون سرریز افقی است. سناریوی prototype-smoke در سه عرض اجرا شد (ناوبری موبایل و بستن با Escape، تب‌های ARIA با کلیدهای RTL، آکاردئون، اعتبارسنجی فرم و reveal). axe در هر سه عرض ۰ نقض و ۱ قاعدهٔ incomplete (color-contrast) داشت؛ کنتراست جفت‌رنگ‌های اصلی توکن‌ها به‌صورت محاسبه‌ای بررسی شد و کمینهٔ آن‌ها از ۴.۵ بالاتر است (مثلاً accent روی accent-soft برابر ۴.۷۰ و muted روی surface-alt برابر ۵.۰۶). محدودیت‌ها: این بازبینی تأیید انسانی/کارفرما نیست، دادهٔ میدانی CWV ندارد و صفحهٔ المنتور واقعی بررسی نشده است."
+}

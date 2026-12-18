@@ -1,0 +1,1382 @@
+{
+  "schemaVersion": 1,
+  "description": "Adaptive client discovery questionnaire. Questions are selected from client-input/project-profile.json by scripts/questionnaire.mjs. Do not ask every question for every project.",
+  "sections": {
+    "A": "کسب‌وکار و هویت پروژه",
+    "B": "مخاطب هدف",
+    "C": "اهداف سایت و تبدیل",
+    "D": "ساختار سایت و صفحات",
+    "E": "محتوا و اطلاعات پویا",
+    "F": "هویت برند",
+    "G": "مراجع طراحی",
+    "H": "نیازهای کارکردی",
+    "I": "محیط فنی",
+    "J": "سئو، دسترس‌پذیری و کارایی",
+    "K": "محدودیت‌ها و تحویل پروژه"
+  },
+  "questions": [
+    {
+      "id": "A1",
+      "section": "A",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "نام کسب‌وکار یا پروژه چیست؟",
+      "help": "نام رسمی یا نام کاری که در سایت و مستندات استفاده می‌شود.",
+      "type": "text"
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "نوع پروژه کدام است؟",
+      "help": "نوع پروژه تعیین می‌کند کدام پرسش‌های شرطی (فروشگاه، رزرو، محتوا و…) مطرح شوند.",
+      "type": "choice",
+      "options": [
+        {
+          "value": "corporate",
+          "label": "سایت شرکتی / معرفی خدمات"
+        },
+        {
+          "value": "ecommerce",
+          "label": "فروشگاه اینترنتی"
+        },
+        {
+          "value": "landing",
+          "label": "لندینگ پیج / کمپین"
+        },
+        {
+          "value": "portfolio",
+          "label": "نمونه‌کار / پورتفولیو"
+        },
+        {
+          "value": "agency",
+          "label": "آژانس / استودیو"
+        },
+        {
+          "value": "education",
+          "label": "آموزشی / دوره"
+        },
+        {
+          "value": "real_estate",
+          "label": "املاک"
+        },
+        {
+          "value": "saas",
+          "label": "SaaS / پلتفرم نرم‌افزاری"
+        },
+        {
+          "value": "directory_marketplace",
+          "label": "دایرکتوری / مارکت‌پلیس"
+        },
+        {
+          "value": "blog_content",
+          "label": "وبلاگ / رسانه محتوایی"
+        },
+        {
+          "value": "custom_web_app",
+          "label": "وب‌اپلیکیشن سفارشی"
+        },
+        {
+          "value": "other",
+          "label": "سایر"
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "priority": "mandatory",
+      "critical": false,
+      "text": "حوزهٔ فعالیت و معرفی کوتاه کسب‌وکار چیست؟",
+      "help": "صنعت، تخصص و آنچه کسب‌وکار ارائه می‌دهد را در دو تا چهار جمله توضیح دهید.",
+      "type": "textarea"
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "priority": "mandatory",
+      "critical": false,
+      "text": "محصولات یا خدمات اصلی کدام‌اند؟",
+      "help": "فهرست اصلی‌ترین محصولات/خدمات و اولویت آن‌ها.",
+      "type": "textarea"
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "مهم‌ترین اهداف کسب‌وکار از این سایت چیست؟",
+      "help": "یک تا سه هدف اصلی و قابل‌سنجش (مثلاً افزایش تماس ورودی، فروش آنلاین، جذب ثبت‌نام).",
+      "type": "textarea"
+    },
+    {
+      "id": "A6",
+      "section": "A",
+      "priority": "optional",
+      "critical": false,
+      "text": "مزیت رقابتی منحصربه‌فرد (USP) شما چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "A7",
+      "section": "A",
+      "priority": "optional",
+      "critical": false,
+      "text": "رقبای اصلی شما چه کسانی هستند؟ (نام یا آدرس سایت)",
+      "type": "textarea"
+    },
+    {
+      "id": "A8",
+      "section": "A",
+      "priority": "mandatory",
+      "critical": false,
+      "text": "بازار جغرافیایی هدف کجاست؟",
+      "help": "مثلاً شهری، کشوری، منطقه‌ای یا جهانی.",
+      "type": "text"
+    },
+    {
+      "id": "A9",
+      "section": "A",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "زبان‌ها و جهت موردنیاز سایت چیست؟",
+      "help": "مثلاً فقط فارسی و راست‌به‌چپ؛ یا فارسی/انگلیسی. اگر مطمئن نیستید، زبان اصلی و جهت را بنویسید.",
+      "type": "textarea"
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "مخاطب اصلی سایت چه کسانی هستند؟",
+      "help": "مشتریان یا کاربران اصلی را توصیف کنید؛ از حدس‌زدن دربارهٔ آن‌ها بدون شاهد پرهیز کنید.",
+      "type": "textarea"
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "priority": "mandatory",
+      "critical": false,
+      "text": "مخاطبان چه نیازها یا مشکلاتی دارند که سایت باید آن‌ها را حل کند؟",
+      "type": "textarea"
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "priority": "optional",
+      "critical": false,
+      "text": "انتظارات اصلی مخاطب از سایت یا برند شما چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "priority": "optional",
+      "critical": false,
+      "text": "ویژگی‌های جمعیت‌شناختی مخاطب (سن، نقش، سطح درآمد و…) در صورت اهمیت چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "B5",
+      "section": "B",
+      "priority": "optional",
+      "critical": false,
+      "text": "پراکندگی جغرافیایی مخاطبان چگونه است؟",
+      "type": "text"
+    },
+    {
+      "id": "B6",
+      "section": "B",
+      "priority": "optional",
+      "critical": false,
+      "text": "آشنایی فنی مخاطب با وب و دستگاه‌های مورداستفاده چگونه است؟",
+      "type": "textarea"
+    },
+    {
+      "id": "B7",
+      "section": "B",
+      "priority": "optional",
+      "critical": false,
+      "text": "سناریوهای اصلی استفادهٔ کاربران از سایت چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "C1",
+      "section": "C",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "هدف اصلی سایت چیست؟",
+      "help": "مثلاً جذب سرنخ، فروش مستقیم، ثبت‌نام، رزرو، نمایش نمونه‌کار یا انتشار محتوا.",
+      "type": "textarea"
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "مهم‌ترین اقدام تبدیل (Conversion) که کاربر باید انجام دهد چیست؟",
+      "help": "مثلاً پر کردن فرم تماس، خرید، تماس تلفنی، رزرو جلسه یا دانلود.",
+      "type": "text"
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "priority": "optional",
+      "critical": false,
+      "text": "اقدامات تبدیل ثانویه کدام‌اند؟",
+      "type": "textarea"
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "priority": "optional",
+      "critical": false,
+      "text": "چه دکمه‌ها یا فراخوان‌های به اقدام (CTA) لازم است؟",
+      "type": "textarea"
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "priority": "optional",
+      "critical": false,
+      "text": "مسیر تصمیم‌گیری و سفر مشتری تا تبدیل را چگونه تصور می‌کنید؟",
+      "type": "textarea"
+    },
+    {
+      "id": "C6",
+      "section": "C",
+      "priority": "optional",
+      "critical": false,
+      "text": "نیازهای تولید سرنخ (Lead Generation) چیست؟",
+      "help": "نوع سرنخ، فیلدهای فرم، روش تحویل و پیگیری.",
+      "type": "textarea"
+    },
+    {
+      "id": "C7",
+      "section": "C",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "project.type",
+          "op": "in",
+          "value": [
+            "ecommerce",
+            "saas",
+            "directory_marketplace",
+            "education"
+          ]
+        },
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "membership"
+        },
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "checkout"
+        }
+      ],
+      "text": "اهداف فروش یا ثبت‌نام چه هستند؟ (تعداد/نرخ هدف، دورهٔ زمانی)",
+      "type": "textarea"
+    },
+    {
+      "id": "C8",
+      "section": "C",
+      "priority": "optional",
+      "critical": false,
+      "text": "موفقیت سایت با چه شاخص‌هایی سنجیده می‌شود؟",
+      "type": "textarea"
+    },
+    {
+      "id": "D1",
+      "section": "D",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "چه صفحاتی برای سایت لازم است؟",
+      "help": "فهرست صفحات و اولویت هر کدام (مثلاً صفحهٔ اصلی، خدمات، درباره ما، تماس، وبلاگ، محصولات).",
+      "type": "textarea"
+    },
+    {
+      "id": "D2",
+      "section": "D",
+      "priority": "conditional",
+      "critical": false,
+      "when": [
+        {
+          "field": "answers.D1",
+          "op": "truthy"
+        }
+      ],
+      "text": "صفحهٔ اصلی باید چه بخش‌هایی داشته باشد؟",
+      "help": "بخش‌های موردنظر و پیام اصلی هر بخش را فهرست کنید؛ اگر نمی‌دانید، بنویسید «پیشنهاد بدهید».",
+      "type": "textarea"
+    },
+    {
+      "id": "D3",
+      "section": "D",
+      "priority": "optional",
+      "critical": false,
+      "text": "ساختار ناوبری، سربرگ و پابرگ چه الزاماتی دارد؟",
+      "type": "textarea"
+    },
+    {
+      "id": "D4",
+      "section": "D",
+      "priority": "conditional",
+      "critical": false,
+      "when": [
+        {
+          "field": "project.type",
+          "op": "eq",
+          "value": "landing"
+        }
+      ],
+      "text": "لندینگ چه الزامات خاصی دارد؟ (طول صفحه، ترافیک ورودی، پیشنهاد ویژه، محدودیت زمانی)",
+      "type": "textarea"
+    },
+    {
+      "id": "D5",
+      "section": "D",
+      "priority": "conditional",
+      "critical": false,
+      "when": [
+        {
+          "field": "project.type",
+          "op": "in",
+          "value": [
+            "ecommerce",
+            "corporate",
+            "agency",
+            "portfolio",
+            "education",
+            "real_estate",
+            "blog_content",
+            "directory_marketplace"
+          ]
+        }
+      ],
+      "text": "چه قالب‌های قابل‌استفادهٔ مجددی لازم است؟ (صفحهٔ خدمت، محصول، مقاله، نمونه‌کار و…)",
+      "type": "textarea"
+    },
+    {
+      "id": "D6",
+      "section": "D",
+      "priority": "conditional",
+      "critical": false,
+      "when": [
+        {
+          "field": "project.type",
+          "op": "in",
+          "value": [
+            "ecommerce",
+            "real_estate",
+            "directory_marketplace",
+            "blog_content"
+          ]
+        }
+      ],
+      "text": "به صفحه‌های فهرست (Listing) و جزئیات (Detail) نیاز دارید؟ برای چه نوع محتوایی؟",
+      "type": "textarea"
+    },
+    {
+      "id": "D7",
+      "section": "D",
+      "priority": "optional",
+      "critical": false,
+      "text": "فرم‌ها و جریان‌های کاربری موردنیاز کدام‌اند؟",
+      "type": "textarea"
+    },
+    {
+      "id": "E1",
+      "section": "E",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "محتوای متنی سایت تا چه اندازه آماده است؟",
+      "help": "اگر متن آماده نیست، مشخص کنید آیا تولید متن را می‌پذیرید یا کارفرما تهیه می‌کند.",
+      "type": "choice",
+      "options": [
+        {
+          "value": "yes",
+          "label": "کامل آماده است"
+        },
+        {
+          "value": "partial",
+          "label": "بخشی آماده است"
+        },
+        {
+          "value": "no",
+          "label": "آماده نیست؛ کارفرما تهیه می‌کند"
+        },
+        {
+          "value": "agent_writes",
+          "label": "آماده نیست؛ تولید متن توسط تیم طراحی مجاز است"
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "section": "E",
+      "priority": "conditional",
+      "critical": false,
+      "when": [
+        {
+          "field": "project.type",
+          "op": "in",
+          "value": [
+            "ecommerce",
+            "corporate",
+            "agency",
+            "education",
+            "real_estate",
+            "directory_marketplace"
+          ]
+        }
+      ],
+      "text": "اطلاعات محصولات یا خدمات (توضیحات، قیمت، ویژگی‌ها، تصاویر) چگونه در اختیار است؟",
+      "type": "textarea"
+    },
+    {
+      "id": "E3",
+      "section": "E",
+      "priority": "conditional",
+      "critical": false,
+      "when": [
+        {
+          "field": "project.type",
+          "op": "in",
+          "value": [
+            "blog_content",
+            "ecommerce",
+            "portfolio",
+            "agency"
+          ]
+        }
+      ],
+      "text": "محتوای مقالات/وبلاگ یا نمونه‌کارها موجود است؟ برنامهٔ انتشار محتوا چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "E4",
+      "section": "E",
+      "priority": "mandatory",
+      "critical": false,
+      "text": "تصویر، ویدیو یا دارایی بصری موجود دارید؟",
+      "help": "فقط وضعیت کلی؛ فایل‌ها را در پوشه‌های client-input/03-VISUAL-ASSETS قرار دهید.",
+      "type": "choice",
+      "options": [
+        {
+          "value": "yes",
+          "label": "بله، کافی است"
+        },
+        {
+          "value": "partial",
+          "label": "بخشی موجود است"
+        },
+        {
+          "value": "no",
+          "label": "نه، نیاز به تولید/تهیه داریم"
+        },
+        {
+          "value": "unknown",
+          "label": "هنوز مشخص نیست"
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "section": "E",
+      "priority": "optional",
+      "critical": false,
+      "text": "نظرات مشتریان، پرسش‌های متداول، اطلاعات شرکت یا راه‌های تماس موجود است؟",
+      "type": "textarea"
+    },
+    {
+      "id": "E6",
+      "section": "E",
+      "priority": "optional",
+      "critical": false,
+      "text": "کدام اطلاعات باید ثابت باشند و کدام از CMS یا دیتابیس به‌صورت پویا نمایش داده شوند؟",
+      "type": "textarea"
+    },
+    {
+      "id": "F1",
+      "section": "F",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "آیا هویت بصری یا برند آماده‌ای دارید؟",
+      "type": "choice",
+      "options": [
+        {
+          "value": "existing",
+          "label": "بله، هویت کامل داریم"
+        },
+        {
+          "value": "partial",
+          "label": "بخشی داریم (لوگو یا رنگ)"
+        },
+        {
+          "value": "none",
+          "label": "نه، هویت نداریم"
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "section": "F",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "answers.F1",
+          "op": "in",
+          "value": [
+            "existing",
+            "partial"
+          ]
+        },
+        {
+          "field": "brand.hasExistingIdentity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "text": "فایل‌های لوگو با چه فرمت‌هایی موجود است؟ (برداری/تصویری، نسخهٔ تیره/روشن)",
+      "type": "textarea"
+    },
+    {
+      "id": "F3",
+      "section": "F",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "answers.F1",
+          "op": "in",
+          "value": [
+            "existing",
+            "partial"
+          ]
+        },
+        {
+          "field": "brand.hasExistingIdentity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "text": "رنگ‌های برند و فونت‌های مورداستفاده (یا فایل‌های آن‌ها) چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "F4",
+      "section": "F",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "answers.F1",
+          "op": "in",
+          "value": [
+            "existing",
+            "partial"
+          ]
+        },
+        {
+          "field": "brand.hasExistingIdentity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "text": "آیا راهنمای برند (Brand Guidelines) یا محدودیت استفاده از هویت دارید؟",
+      "type": "textarea"
+    },
+    {
+      "id": "F5",
+      "section": "F",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "answers.F1",
+          "op": "eq",
+          "value": "none"
+        },
+        {
+          "field": "brand.hasExistingIdentity",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "text": "چه سبک یا حال‌وهوایی را می‌پسندید؟ اگر ترجیح می‌دهید ما پیشنهاد دهیم، بنویسید «پیشنهاد بدهید».",
+      "type": "textarea"
+    },
+    {
+      "id": "F6",
+      "section": "F",
+      "priority": "optional",
+      "critical": false,
+      "text": "چه سبک‌ها، رنگ‌ها یا عناصری را در سایت نمی‌پسندید؟",
+      "type": "textarea"
+    },
+    {
+      "id": "F7",
+      "section": "F",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "answers.F1",
+          "op": "eq",
+          "value": "none"
+        },
+        {
+          "field": "brand.hasExistingIdentity",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "text": "آیا موافقید جهت بصری و هویت سایت توسط تیم طراحی توسعه یابد و برای تأیید ارائه شود؟",
+      "type": "choice",
+      "options": [
+        {
+          "value": "yes",
+          "label": "بله، پیشنهاد دهید و تأیید می‌کنم"
+        },
+        {
+          "value": "needs_approval",
+          "label": "بله، اما نیاز به تأیید مدیریت دارد"
+        },
+        {
+          "value": "no",
+          "label": "نه، هویت جداگانه ارائه می‌شود"
+        }
+      ]
+    },
+    {
+      "id": "F8",
+      "section": "F",
+      "priority": "optional",
+      "critical": false,
+      "text": "آیا مواد بازاریابی موجود (بروشور، کاتالوگ، آیکون، تصویرسازی) دارید؟",
+      "type": "textarea"
+    },
+    {
+      "id": "G1",
+      "section": "G",
+      "priority": "optional",
+      "critical": false,
+      "text": "چه وب‌سایت‌های مرجع یا رقیبی را برای الهام‌گرفتن از اصول طراحی معرفی می‌کنید؟",
+      "help": "آدرس سایت‌ها را بنویسید؛ کپی مستقیم ممنوع است و فقط اصول مفید استخراج می‌شود.",
+      "type": "textarea"
+    },
+    {
+      "id": "G2",
+      "section": "G",
+      "priority": "conditional",
+      "critical": false,
+      "when": [
+        {
+          "field": "answers.G1",
+          "op": "truthy"
+        }
+      ],
+      "text": "در هر مرجع چه چیزی را می‌پسندید و چه چیزی را نمی‌پسندید؟",
+      "type": "textarea"
+    },
+    {
+      "id": "G3",
+      "section": "G",
+      "priority": "optional",
+      "critical": false,
+      "text": "نمونهٔ طراحی صفحه‌ها یا صفحاتی که پسندیده‌اید (اسکرین‌شات/فایل) دارید؟",
+      "help": "فایل‌ها را در client-input/04-DESIGN-REFERENCES قرار دهید.",
+      "type": "textarea"
+    },
+    {
+      "id": "G4",
+      "section": "G",
+      "priority": "optional",
+      "critical": false,
+      "text": "نمونهٔ اجزای موردپسند (دکمه، کارت، فرم، منو و…) دارید؟",
+      "type": "textarea"
+    },
+    {
+      "id": "G5",
+      "section": "G",
+      "priority": "optional",
+      "critical": false,
+      "text": "نمونهٔ طراحی‌هایی که نمی‌خواهید شبیه آن‌ها باشد چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "H1",
+      "section": "H",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "سایت به چه قابلیت‌های کارکردی نیاز دارد؟",
+      "help": "فقط موارد لازم را انتخاب کنید؛ اگر قابلیت خاصی در فهرست نیست، در توضیحات بنویسید.",
+      "type": "multi",
+      "options": [
+        {
+          "value": "search",
+          "label": "جست‌وجو"
+        },
+        {
+          "value": "filtering",
+          "label": "فیلتر"
+        },
+        {
+          "value": "sorting",
+          "label": "مرتب‌سازی"
+        },
+        {
+          "value": "user_registration",
+          "label": "ثبت‌نام کاربر"
+        },
+        {
+          "value": "user_accounts",
+          "label": "حساب کاربری"
+        },
+        {
+          "value": "cart",
+          "label": "سبد خرید"
+        },
+        {
+          "value": "checkout",
+          "label": "تسویه‌حساب"
+        },
+        {
+          "value": "online_payment",
+          "label": "پرداخت آنلاین"
+        },
+        {
+          "value": "product_variations",
+          "label": "تنوع محصول"
+        },
+        {
+          "value": "booking",
+          "label": "رزرو / تقویم"
+        },
+        {
+          "value": "contact_forms",
+          "label": "فرم تماس"
+        },
+        {
+          "value": "chat",
+          "label": "گفت‌وگوی آنلاین"
+        },
+        {
+          "value": "notifications",
+          "label": "اعلان‌ها"
+        },
+        {
+          "value": "membership",
+          "label": "عضویت / محتوای محدود"
+        },
+        {
+          "value": "dynamic_listings",
+          "label": "فهرست‌های پویا"
+        },
+        {
+          "value": "dashboard",
+          "label": "داشبورد"
+        },
+        {
+          "value": "third_party_integrations",
+          "label": "یکپارچه‌سازی با سرویس‌های شخص ثالث"
+        },
+        {
+          "value": "custom_interactions",
+          "label": "تعاملات سفارشی"
+        },
+        {
+          "value": "blog",
+          "label": "وبلاگ / مقالات"
+        },
+        {
+          "value": "multilingual",
+          "label": "چندزبانه"
+        },
+        {
+          "value": "none",
+          "label": "هیچ‌کدام (سایت معرفی ساده)"
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "section": "H",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "search"
+        },
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "filtering"
+        },
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "sorting"
+        }
+      ],
+      "text": "جست‌وجو، فیلتر و مرتب‌سازی روی چه محتوایی و بر اساس چه معیارهایی لازم است؟",
+      "type": "textarea"
+    },
+    {
+      "id": "H3",
+      "section": "H",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "user_registration"
+        },
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "user_accounts"
+        },
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "membership"
+        },
+        {
+          "field": "project.type",
+          "op": "in",
+          "value": [
+            "saas",
+            "education",
+            "custom_web_app"
+          ]
+        }
+      ],
+      "text": "نقش‌های کاربری، سطوح دسترسی و امکانات حساب کاربری چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "H4",
+      "section": "H",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "project.type",
+          "op": "eq",
+          "value": "ecommerce"
+        },
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "cart"
+        },
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "checkout"
+        },
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "online_payment"
+        }
+      ],
+      "text": "جزئیات سبد خرید، تسویه‌حساب و پرداخت چیست؟ (درگاه، ارز، مالیات، ارسال، فاکتور)",
+      "type": "textarea"
+    },
+    {
+      "id": "H5",
+      "section": "H",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "booking"
+        },
+        {
+          "field": "project.type",
+          "op": "eq",
+          "value": "real_estate"
+        }
+      ],
+      "text": "جزئیات رزرو/تقویم/مشاهدهٔ حضوری و قوانین تأیید یا لغو چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "H6",
+      "section": "H",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "project.type",
+          "op": "eq",
+          "value": "ecommerce"
+        },
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "product_variations"
+        }
+      ],
+      "text": "محصولات تنوع (اندازه، رنگ و…) یا محدودیت موجودی دارند؟ جزئیات را بنویسید.",
+      "type": "textarea"
+    },
+    {
+      "id": "H7",
+      "section": "H",
+      "priority": "conditional",
+      "critical": false,
+      "when": [
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "third_party_integrations"
+        }
+      ],
+      "text": "به کدام سرویس‌ها یا APIها یکپارچه‌سازی لازم است؟ (CRM، ایمیل، پیامک، حسابداری، نقشه و…)",
+      "type": "textarea"
+    },
+    {
+      "id": "H8",
+      "section": "H",
+      "priority": "conditional",
+      "critical": false,
+      "when": [
+        {
+          "field": "features",
+          "op": "includes",
+          "value": "custom_interactions"
+        }
+      ],
+      "text": "تعاملات سفارشی موردنیاز را توضیح دهید (رفتار، ورودی، خروجی، محدودیت‌ها).",
+      "type": "textarea"
+    },
+    {
+      "id": "I1",
+      "section": "I",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "وضعیت سایت چیست؟",
+      "type": "choice",
+      "options": [
+        {
+          "value": "new",
+          "label": "سایت جدید از صفر"
+        },
+        {
+          "value": "redesign",
+          "label": "بازطراحی سایت موجود"
+        },
+        {
+          "value": "existing_site_update",
+          "label": "به‌روزرسانی/توسعهٔ سایت موجود"
+        },
+        {
+          "value": "not_sure",
+          "label": "مطمئن نیستم"
+        }
+      ]
+    },
+    {
+      "id": "I2",
+      "section": "I",
+      "priority": "mandatory",
+      "critical": true,
+      "text": "پلتفرم، CMS یا فناوری موردنظر برای پیاده‌سازی چیست؟",
+      "help": "اگر انتخاب نکرده‌اید، «تصمیم‌گیری با پیشنهاد عامل» (undecided) را انتخاب کنید. فرض نکنید همهٔ پروژه‌ها وردپرس هستند.",
+      "type": "choice",
+      "options": [
+        {
+          "value": "wordpress",
+          "label": "وردپرس"
+        },
+        {
+          "value": "shopify",
+          "label": "Shopify"
+        },
+        {
+          "value": "webflow",
+          "label": "Webflow"
+        },
+        {
+          "value": "nextjs",
+          "label": "Next.js / React"
+        },
+        {
+          "value": "laravel",
+          "label": "Laravel / PHP"
+        },
+        {
+          "value": "django",
+          "label": "Django / Python"
+        },
+        {
+          "value": "static",
+          "label": "سایت استاتیک / HTML-CSS-JS"
+        },
+        {
+          "value": "custom",
+          "label": "کد سفارشی / سایر"
+        },
+        {
+          "value": "none",
+          "label": "پلتفرم خاصی لازم نیست"
+        },
+        {
+          "value": "undecided",
+          "label": "تصمیم‌گیری با پیشنهاد عامل"
+        }
+      ]
+    },
+    {
+      "id": "I3",
+      "section": "I",
+      "priority": "conditional",
+      "critical": false,
+      "whenAny": [
+        {
+          "field": "answers.I1",
+          "op": "in",
+          "value": [
+            "redesign",
+            "existing_site_update"
+          ]
+        },
+        {
+          "field": "stack.existingSite",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "text": "آدرس سایت فعلی و محیط استیجینگ (در صورت وجود) چیست؟ روش دسترسی امن چگونه است؟",
+      "help": "هرگز رمز عبور یا توکن را در این فایل ننویسید؛ فقط نام روش دسترسی (مثلاً دعوت مدیر وردپرس یا مدیر رمزها) را بنویسید.",
+      "type": "textarea"
+    },
+    {
+      "id": "I4",
+      "section": "I",
+      "priority": "conditional",
+      "critical": false,
+      "answeredBy": "agent_or_client",
+      "whenAny": [
+        {
+          "field": "stack.cms",
+          "op": "eq",
+          "value": "wordpress"
+        },
+        {
+          "field": "answers.I2",
+          "op": "eq",
+          "value": "wordpress"
+        }
+      ],
+      "text": "نسخه‌های وردپرس، المنتور و Elementor Pro (در صورت وجود) چیست؟",
+      "help": "عامل می‌تواند با دسترسی امن از پیشخوان کشف کند؛ مشتری نیز می‌تواند از صفحهٔ افزونه‌ها/دربارهٔ وردپرس کپی کند.",
+      "type": "text"
+    },
+    {
+      "id": "I5",
+      "section": "I",
+      "priority": "conditional",
+      "critical": false,
+      "answeredBy": "agent_or_client",
+      "whenAny": [
+        {
+          "field": "stack.cms",
+          "op": "eq",
+          "value": "wordpress"
+        },
+        {
+          "field": "answers.I2",
+          "op": "eq",
+          "value": "wordpress"
+        }
+      ],
+      "text": "قالب فعلی، قالب فرزند، افزونه‌های اصلی و صفحه‌ساز مورداستفاده (مثلاً المنتور یا بلوک‌های وردپرس) چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "I5b",
+      "section": "I",
+      "priority": "conditional",
+      "critical": false,
+      "answeredBy": "agent_or_client",
+      "whenAny": [
+        {
+          "field": "stack.cms",
+          "op": "eq",
+          "value": "wordpress"
+        },
+        {
+          "field": "answers.I2",
+          "op": "eq",
+          "value": "wordpress"
+        }
+      ],
+      "text": "صفحه‌ساز اصلی سایت (در صورت وجود) چیست؟",
+      "help": "اگر سایت وردپرسی از المنتور استفاده می‌کند، پرسش‌های ویژهٔ المنتور فعال می‌شوند. اگر هنوز انتخاب نشده، «نامشخص» را انتخاب کنید.",
+      "type": "choice",
+      "options": [
+        {
+          "value": "elementor",
+          "label": "المنتور"
+        },
+        {
+          "value": "gutenberg",
+          "label": "ویرایشگر بلوک وردپرس"
+        },
+        {
+          "value": "other",
+          "label": "سایر صفحه‌سازها"
+        },
+        {
+          "value": "none",
+          "label": "بدون صفحه‌ساز اختصاصی"
+        },
+        {
+          "value": "unknown",
+          "label": "نامشخص"
+        }
+      ]
+    },
+    {
+      "id": "I6",
+      "section": "I",
+      "priority": "conditional",
+      "critical": false,
+      "answeredBy": "agent",
+      "when": [
+        {
+          "field": "stack.pageBuilder",
+          "op": "eq",
+          "value": "elementor"
+        }
+      ],
+      "text": "کدام ویجت‌های المنتور در دسترس‌اند؟ Atomic Elements فعال است؟ Container فعال است؟ Loop Grid/Theme Builder در دسترس است؟",
+      "help": "این مورد فقط وقتی پرسیده می‌شود که المنتور بخشی از پروژه باشد؛ عامل آن را از سایت واقعی کشف و در project-profile.json ثبت می‌کند.",
+      "type": "textarea"
+    },
+    {
+      "id": "I7",
+      "section": "I",
+      "priority": "conditional",
+      "critical": false,
+      "answeredBy": "agent_or_client",
+      "whenAny": [
+        {
+          "field": "stack.cms",
+          "op": "eq",
+          "value": "wordpress"
+        },
+        {
+          "field": "answers.I2",
+          "op": "eq",
+          "value": "wordpress"
+        }
+      ],
+      "text": "میزبانی، محدودیت‌های سرور، کش، افزونه‌های فرم/امنیت و محدودیت‌های فنی سایت وردپرسی چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "I8",
+      "section": "I",
+      "priority": "conditional",
+      "critical": false,
+      "answeredBy": "agent_or_client",
+      "whenAny": [
+        {
+          "field": "answers.I2",
+          "op": "in",
+          "value": [
+            "nextjs",
+            "laravel",
+            "django",
+            "static",
+            "custom"
+          ]
+        },
+        {
+          "field": "stack.framework",
+          "op": "truthy"
+        }
+      ],
+      "text": "برای پیاده‌سازی غیر وردپرسی: فریم‌ورک/زبان، مخزن کد، پایگاه داده، APIها و روش استقرار چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "I9",
+      "section": "I",
+      "priority": "mandatory",
+      "critical": false,
+      "text": "چه محدودیت‌های فنی یا الزامات پشتیبانی مرورگر/دستگاه وجود دارد؟",
+      "help": "مثلاً پشتیبانی از مرورگرهای قدیمی، محدودیت میزبان، الزامات سازمانی یا شبکه.",
+      "type": "textarea"
+    },
+    {
+      "id": "I10",
+      "section": "I",
+      "priority": "mandatory",
+      "critical": false,
+      "text": "چه دسترسی‌هایی لازم خواهد بود و از چه روش امنی ارائه می‌شوند؟",
+      "help": "هرگز رمز عبور، کلید API یا توکن را در این فایل یا چت عمومی ننویسید؛ فقط نوع دسترسی (مثلاً دعوت مدیر وردپرس، مهمان استیجینگ، مدیر رمزها) را مشخص کنید.",
+      "type": "textarea"
+    },
+    {
+      "id": "J1",
+      "section": "J",
+      "priority": "optional",
+      "critical": false,
+      "text": "الزامات سئو و دیده‌شدن در جست‌وجو چیست؟ (کلمات هدف، رقابت، نیاز به سئوی محلی)",
+      "type": "textarea"
+    },
+    {
+      "id": "J2",
+      "section": "J",
+      "priority": "optional",
+      "critical": false,
+      "text": "نیازهای سئوی فنی، دادهٔ ساختاریافته، نقشهٔ سایت یا ریدایرکت (در بازطراحی) چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "J3",
+      "section": "J",
+      "priority": "optional",
+      "critical": false,
+      "text": "الزامات دسترس‌پذیری (مثلاً WCAG 2.2 AA) یا مخاطبان با نیازهای خاص چیست؟",
+      "help": "در صورت نبود الزام صریح، پیش‌فرض چارچوب WCAG 2.2 AA خواهد بود.",
+      "type": "textarea"
+    },
+    {
+      "id": "J4",
+      "section": "J",
+      "priority": "optional",
+      "critical": false,
+      "text": "هدف کارایی و Core Web Vitals چیست؟ (در صورت نبود الزام: LCP ≤ 2.5s، INP ≤ 200ms، CLS ≤ 0.1)",
+      "type": "textarea"
+    },
+    {
+      "id": "J5",
+      "section": "J",
+      "priority": "optional",
+      "critical": false,
+      "text": "محدودیت‌ها یا انتظارات بهینه‌سازی تصویر، ویدیو و رسانه چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "J6",
+      "section": "J",
+      "priority": "optional",
+      "critical": false,
+      "text": "انتظارات خاصی دربارهٔ استفادهٔ موبایل یا دستگاه‌های لمسی دارید؟",
+      "type": "textarea"
+    },
+    {
+      "id": "J7",
+      "section": "J",
+      "priority": "mandatory",
+      "critical": false,
+      "text": "الزامات امنیت، حریم خصوصی یا انطباق (مثل سیاست حفظ حریم خصوصی، GDPR یا قوانین محلی) چیست؟",
+      "type": "choice",
+      "options": [
+        {
+          "value": "none",
+          "label": "الزام خاصی نیست"
+        },
+        {
+          "value": "privacy_policy",
+          "label": "صفحهٔ حریم خصوصی و شرایط استفاده"
+        },
+        {
+          "value": "cookie_consent",
+          "label": "رضایت کوکی/ردیابی"
+        },
+        {
+          "value": "gdpr",
+          "label": "GDPR یا انطباق مشابه"
+        },
+        {
+          "value": "other",
+          "label": "سایر (توضیح در یادداشت)"
+        }
+      ]
+    },
+    {
+      "id": "J8",
+      "section": "J",
+      "priority": "optional",
+      "critical": false,
+      "text": "نیازهای تحلیل و اندازه‌گیری (Google Analytics، Search Console، ابزار RUM یا رضایت کوکی) چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "K1",
+      "section": "K",
+      "priority": "optional",
+      "critical": false,
+      "text": "مهلت یا تاریخ انتشار موردنظر چیست؟",
+      "type": "text"
+    },
+    {
+      "id": "K2",
+      "section": "K",
+      "priority": "optional",
+      "critical": false,
+      "text": "بازهٔ بودجه یا محدودیت‌های مالی در صورت وجود چیست؟",
+      "help": "فقط در صورتی که بر امکان‌سنجی یا معماری اثر دارد.",
+      "type": "text"
+    },
+    {
+      "id": "K3",
+      "section": "K",
+      "priority": "optional",
+      "critical": false,
+      "text": "دامنهٔ کار و موارد خارج از دامنه (Exclusions) چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "K4",
+      "section": "K",
+      "priority": "optional",
+      "critical": false,
+      "text": "مراحل و نقاط تحویل (Milestones) لازم چیست؟",
+      "type": "textarea"
+    },
+    {
+      "id": "K5",
+      "section": "K",
+      "priority": "optional",
+      "critical": false,
+      "text": "فرایند تأیید و تصمیم‌گیرندهٔ نهایی پروژه چه کسی است؟",
+      "type": "textarea"
+    },
+    {
+      "id": "K6",
+      "section": "K",
+      "priority": "optional",
+      "critical": false,
+      "text": "چه منابعی از سمت کارفرما در دسترس است؟ (مالک محتوا، طراح، عکاس، دسترسی‌ها)",
+      "type": "textarea"
+    },
+    {
+      "id": "K7",
+      "section": "K",
+      "priority": "optional",
+      "critical": false,
+      "text": "چه تعهدات یا محدودیت‌های فنی/تجاری موجودی بر پروژه اثر می‌گذارد؟",
+      "type": "textarea"
+    }
+  ]
+}

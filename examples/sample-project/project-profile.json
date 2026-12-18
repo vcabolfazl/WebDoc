@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "استودیو نارون (نمونهٔ ساختگی)",
+    "type": "corporate",
+    "languages": ["fa"],
+    "direction": "rtl",
+    "client": "نمونهٔ ساختگی — بدون مشتری واقعی"
+  },
+  "stack": {
+    "cms": "none",
+    "framework": "static",
+    "pageBuilder": ""
+  },
+  "features": ["contact-form", "portfolio-gallery"],
+  "brand": {
+    "guidelinesProvided": true,
+    "notes": "پالت و قلم ساختگی؛ جزئیات در client-input/01-BRAND-IDENTITY/brand-guidelines.md"
+  },
+  "answers": {
+    "A1": "استودیو نارون (نمونهٔ ساختگی)",
+    "A2": "corporate",
+    "A5": "جذب تماس برای مشاورهٔ طراحی داخلی و نمایش نمونه‌کارها",
+    "A9": "فقط فارسی و راست‌به‌چپ",
+    "B1": "صاحبان خانه و دفترهای کوچک در یک شهر خیالی",
+    "C1": "دریافت درخواست مشاوره",
+    "C2": "پر کردن فرم تماس یا تماس تلفنی",
+    "D1": "خانه، خدمات، نمونه‌کارها، دربارهٔ ما، تماس",
+    "E1": "متن‌ها نیمه‌آماده‌اند و باید در کشف تکمیل شوند",
+    "F1": "راهنمای برند ساختگی موجود است",
+    "H1": "contact-form,portfolio-gallery",
+    "I1": "none",
+    "I2": "static",
+    "I5b": "none"
+  },
+  "answersMeta": {
+    "A1": { "source": "example-fictional", "recordedAt": "2026-12-18T00:00:00.000Z" }
+  },
+  "knowledge": {
+    "assumptions": [
+      "نمونهٔ ساختگی است؛ محتوای واقعی و هویت بصری باید در پروژهٔ واقعی از مشتری گرفته شود."
+    ],
+    "unresolvedQuestions": [
+      "دسترسی به دامنه و میزبان هنوز مشخص نیست."
+    ]
+  }
+}

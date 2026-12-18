@@ -1,0 +1,30 @@
+{
+  "_instructions": "این فایل را به qa/reports/review.json کپی کنید و پس از اجرای همهٔ ابزارها و بازبینی واقعی (مشاهدهٔ اسکرین‌شات‌ها، تست کیبورد، تست فرم/تب‌ها) صادقانه پر کنید. gate.mjs فقط به همین رکورد اعتماد می‌کند. مقادیر امتیاز باید با وزن‌های docs/DESIGN_QA.md سازگار باشند.",
+  "target": "prototype/index.html",
+  "kind": "prototype",
+  "reviewer": "نام بازبین",
+  "reviewedAt": "YYYY-MM-DD",
+  "scenarioRan": true,
+  "manualChecks": {
+    "keyboard": true,
+    "focusVisible": true,
+    "contrast": true,
+    "responsive": true,
+    "technicalIntegrity": true
+  },
+  "scores": {
+    "artDirection": 0,
+    "visualDesign": 0,
+    "uiTypography": 0,
+    "uxUsability": 0,
+    "motion": 0,
+    "responsive": 0,
+    "technical": 0
+  },
+  "manualGates": {
+    "E": { "status": "na", "note": "برای پیش‌نمونهٔ محلی، صفحهٔ المنتوری وجود ندارد." },
+    "F": { "status": "pass", "note": "شاهد: runtime-audit (LCP/CLS آزمایشگاهی) و بودجهٔ حجم design-audit." }
+  },
+  "fieldCwv": null,
+  "notes": "خلاصهٔ یافته‌های کلیدی، اصلاحات انجام‌شده و محدودیت‌های باقی‌مانده."
+}

@@ -1,0 +1,6 @@
+# PRIVATE PROJECT MODE — managed by scripts/init-project.mjs
+# Generated readiness/discovery output may be committed to this private project.
+# Disposable scratch and cache stay local.
+_tmp/
+cache/
+*.log

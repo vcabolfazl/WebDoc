@@ -1,0 +1,23 @@
+{
+  "name": "website-design-agent-framework",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Reusable website design agent framework: adaptive onboarding, client input management, progressive context loading, safe GitHub sync, and optional evidence-based QA gates.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "onboard": "node scripts/onboard.mjs",
+    "discover": "node scripts/discover.mjs",
+    "questionnaire": "node scripts/questionnaire.mjs",
+    "context": "node scripts/context.mjs",
+    "sync": "node scripts/sync.mjs",
+    "check-secrets": "node scripts/check-secrets.mjs",
+    "init-project": "node scripts/init-project.mjs",
+    "docs:event": "node scripts/update-docs.mjs",
+    "test": "node --test scripts/tests/framework.test.mjs",
+    "test:framework": "node --test scripts/tests/framework.test.mjs"
+  }
+}

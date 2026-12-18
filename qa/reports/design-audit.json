@@ -1,0 +1,537 @@
+{
+  "tool": "design-audit",
+  "generatedAt": "2026-12-18T12:37:25.637Z",
+  "source": {
+    "dir": "prototype",
+    "html": "prototype/index.html",
+    "expectLang": "fa",
+    "expectDir": "rtl"
+  },
+  "stats": {
+    "html": 43758,
+    "css": 43764,
+    "js": 7808,
+    "fonts": 111152,
+    "images": 0,
+    "files": {
+      "html": [
+        "prototype/index.html"
+      ],
+      "css": [
+        "prototype/css/base.css",
+        "prototype/css/components.css",
+        "prototype/css/tokens.css"
+      ],
+      "js": [
+        "prototype/js/main.js"
+      ],
+      "fonts": [
+        "prototype/assets/fonts/Vazirmatn-Variable.woff2"
+      ],
+      "images": []
+    }
+  },
+  "checks": [
+    {
+      "id": "html-lang",
+      "code": "DA-html-lang",
+      "group": "document",
+      "severity": "error",
+      "pass": true,
+      "detail": "<html lang=\"fa\">, expected \"fa\""
+    },
+    {
+      "id": "html-dir",
+      "code": "DA-html-dir",
+      "group": "document",
+      "severity": "error",
+      "pass": true,
+      "detail": "<html dir=\"rtl\">, expected \"rtl\""
+    },
+    {
+      "id": "meta-charset",
+      "code": "DA-meta-charset",
+      "group": "document",
+      "severity": "error",
+      "pass": true,
+      "detail": "UTF-8 charset declared"
+    },
+    {
+      "id": "meta-viewport",
+      "code": "DA-meta-viewport",
+      "group": "document",
+      "severity": "error",
+      "pass": true,
+      "detail": "viewport: \"width=device-width, initial-scale=1\""
+    },
+    {
+      "id": "viewport-zoom-allowed",
+      "code": "DA-viewport-zoom",
+      "group": "accessibility",
+      "severity": "error",
+      "pass": true,
+      "detail": "Pinch-zoom is not disabled by the viewport meta"
+    },
+    {
+      "id": "document-title",
+      "code": "DA-document-title",
+      "group": "document",
+      "severity": "error",
+      "pass": true,
+      "detail": "title: \"وبداک — آزمایشگاه سیستم طراحی وب‌سایت‌های فارسی\" (47 chars)"
+    },
+    {
+      "id": "meta-description",
+      "code": "DA-meta-description",
+      "group": "document",
+      "severity": "error",
+      "pass": true,
+      "detail": "meta description length: 117 chars"
+    },
+    {
+      "id": "single-h1",
+      "code": "DA-single-h1",
+      "group": "structure",
+      "severity": "error",
+      "pass": true,
+      "detail": "found 1 <h1> (\"آزمایشگاه سیستم طراحی برای وب‌سایت‌های فارسی\")"
+    },
+    {
+      "id": "heading-order",
+      "code": "DA-heading-order",
+      "group": "structure",
+      "severity": "error",
+      "pass": true,
+      "detail": "33 headings, outline starts at h1 without skipped levels"
+    },
+    {
+      "id": "headings-nonempty",
+      "code": "DA-heading-empty",
+      "group": "structure",
+      "severity": "error",
+      "pass": true,
+      "detail": "0 empty heading(s)"
+    },
+    {
+      "id": "img-alt",
+      "code": "DA-img-alt",
+      "group": "accessibility",
+      "severity": "error",
+      "pass": true,
+      "detail": "0 <img>, missing alt: 0"
+    },
+    {
+      "id": "svg-aria",
+      "code": "DA-svg-aria",
+      "group": "accessibility",
+      "severity": "error",
+      "pass": true,
+      "detail": "11 inline <svg>, without aria-hidden or role=\"img\"+label: 0"
+    },
+    {
+      "id": "landmark-main",
+      "code": "DA-landmarks",
+      "group": "structure",
+      "severity": "error",
+      "pass": true,
+      "detail": "<main> count: 1"
+    },
+    {
+      "id": "landmark-header",
+      "code": "DA-landmarks",
+      "group": "structure",
+      "severity": "error",
+      "pass": true,
+      "detail": "<header> landmark present"
+    },
+    {
+      "id": "landmark-nav",
+      "code": "DA-landmarks",
+      "group": "structure",
+      "severity": "error",
+      "pass": true,
+      "detail": "<nav> landmark present"
+    },
+    {
+      "id": "landmark-footer",
+      "code": "DA-landmarks",
+      "group": "structure",
+      "severity": "error",
+      "pass": true,
+      "detail": "<footer> landmark present"
+    },
+    {
+      "id": "skip-link",
+      "code": "DA-skip-link",
+      "group": "accessibility",
+      "severity": "error",
+      "pass": true,
+      "detail": "first link is a skip link to in-page content"
+    },
+    {
+      "id": "links-href",
+      "code": "DA-link-placeholder",
+      "group": "functionality",
+      "severity": "error",
+      "pass": true,
+      "detail": "18 links, placeholder/missing href: 0"
+    },
+    {
+      "id": "links-name",
+      "code": "DA-link-name",
+      "group": "accessibility",
+      "severity": "error",
+      "pass": true,
+      "detail": "0 link(s) without accessible name"
+    },
+    {
+      "id": "anchors-resolve",
+      "code": "DA-anchor-missing",
+      "group": "functionality",
+      "severity": "error",
+      "pass": true,
+      "detail": "18 in-page anchor(s), broken: 0"
+    },
+    {
+      "id": "button-type",
+      "code": "DA-button-type",
+      "group": "structure",
+      "severity": "error",
+      "pass": true,
+      "detail": "10 <button>, missing type attribute: 0"
+    },
+    {
+      "id": "buttons-name",
+      "code": "DA-button-name",
+      "group": "accessibility",
+      "severity": "error",
+      "pass": true,
+      "detail": "0 button(s) without accessible name"
+    },
+    {
+      "id": "form-labels",
+      "code": "DA-form-label",
+      "group": "accessibility",
+      "severity": "error",
+      "pass": true,
+      "detail": "5 form control(s), without label/aria-label: 0"
+    },
+    {
+      "id": "tabindex-order",
+      "code": "DA-tabindex-positive",
+      "group": "accessibility",
+      "severity": "error",
+      "pass": true,
+      "detail": "positive tabindex values: 0"
+    },
+    {
+      "id": "unique-ids",
+      "code": "DA-duplicate-id",
+      "group": "structure",
+      "severity": "error",
+      "pass": true,
+      "detail": "duplicate id(s): none"
+    },
+    {
+      "id": "no-external-resources",
+      "code": "DA-external-resource",
+      "group": "performance",
+      "severity": "error",
+      "pass": true,
+      "detail": "external HTML resource references: 0"
+    },
+    {
+      "id": "no-external-css",
+      "code": "DA-external-resource",
+      "group": "performance",
+      "severity": "error",
+      "pass": true,
+      "detail": "external CSS url() references: 0"
+    },
+    {
+      "id": "no-inline-style",
+      "code": "DA-inline-style",
+      "group": "maintainability",
+      "severity": "warn",
+      "pass": true,
+      "detail": "inline style attributes: 0"
+    },
+    {
+      "id": "css-tokens",
+      "code": "DA-css-tokens",
+      "group": "maintainability",
+      "severity": "error",
+      "pass": true,
+      "detail": "73 unique CSS custom properties defined"
+    },
+    {
+      "id": "css-focus-visible",
+      "code": "DA-css-focus-visible",
+      "group": "accessibility",
+      "severity": "error",
+      "pass": true,
+      "detail": ":focus-visible styling present"
+    },
+    {
+      "id": "css-reduced-motion",
+      "code": "DA-css-reduced-motion",
+      "group": "accessibility",
+      "severity": "error",
+      "pass": true,
+      "detail": "prefers-reduced-motion: reduce handling present"
+    },
+    {
+      "id": "css-outline-none",
+      "code": "DA-css-outline-none",
+      "group": "accessibility",
+      "severity": "error",
+      "pass": true,
+      "detail": "no bare outline:none/0 rules"
+    },
+    {
+      "id": "css-font-display",
+      "code": "DA-font-display",
+      "group": "performance",
+      "severity": "error",
+      "pass": true,
+      "detail": "1 @font-face rule(s); font-display: optional (1 allowed)"
+    },
+    {
+      "id": "css-important",
+      "code": "DA-css-important",
+      "group": "maintainability",
+      "severity": "warn",
+      "pass": true,
+      "detail": "!important occurrences: 0"
+    },
+    {
+      "id": "js-external-files",
+      "code": "DA-inline-js",
+      "group": "maintainability",
+      "severity": "warn",
+      "pass": true,
+      "detail": "inline <script> blocks: 0"
+    },
+    {
+      "id": "css-external-files",
+      "code": "DA-inline-css",
+      "group": "maintainability",
+      "severity": "warn",
+      "pass": true,
+      "detail": "inline <style> blocks: 0"
+    },
+    {
+      "id": "js-no-eval",
+      "code": "DA-js-eval",
+      "group": "security",
+      "severity": "error",
+      "pass": true,
+      "detail": "no eval()/new Function() usage"
+    },
+    {
+      "id": "js-no-document-write",
+      "code": "DA-js-document-write",
+      "group": "security",
+      "severity": "error",
+      "pass": true,
+      "detail": "no document.write() usage"
+    },
+    {
+      "id": "js-no-innerhtml",
+      "code": "DA-js-innerhtml",
+      "group": "security",
+      "severity": "warn",
+      "pass": true,
+      "detail": "innerHTML/outerHTML assignments: 0"
+    },
+    {
+      "id": "budget-html",
+      "code": "DA-budget-html",
+      "group": "performance",
+      "severity": "error",
+      "pass": true,
+      "detail": "prototype html: 42.7 KB (budget 90 KB)"
+    },
+    {
+      "id": "budget-css",
+      "code": "DA-budget-css",
+      "group": "performance",
+      "severity": "error",
+      "pass": true,
+      "detail": "prototype css: 42.7 KB (budget 90 KB)"
+    },
+    {
+      "id": "budget-js",
+      "code": "DA-budget-js",
+      "group": "performance",
+      "severity": "error",
+      "pass": true,
+      "detail": "prototype js: 7.6 KB (budget 40 KB)"
+    },
+    {
+      "id": "budget-fonts",
+      "code": "DA-budget-fonts",
+      "group": "performance",
+      "severity": "error",
+      "pass": true,
+      "detail": "prototype fonts: 108.5 KB (budget 400 KB)"
+    },
+    {
+      "id": "budget-images",
+      "code": "DA-budget-images",
+      "group": "performance",
+      "severity": "error",
+      "pass": true,
+      "detail": "prototype images: 0.0 KB (budget 500 KB)"
+    }
+  ],
+  "summary": {
+    "total": 44,
+    "passed": 44,
+    "errors": 0,
+    "warnings": 0,
+    "textChars": 7436,
+    "headings": [
+      {
+        "level": 1,
+        "text": "آزمایشگاه سیستم طراحی برای وب‌سایت‌های فارسی"
+      },
+      {
+        "level": 2,
+        "text": "پایه‌هایی که همه‌چیز از آن‌ها ساخته می‌شود"
+      },
+      {
+        "level": 3,
+        "text": "پالت رنگ"
+      },
+      {
+        "level": 4,
+        "text": "جوهر"
+      },
+      {
+        "level": 4,
+        "text": "لاجورد"
+      },
+      {
+        "level": 4,
+        "text": "سفال"
+      },
+      {
+        "level": 4,
+        "text": "کاغذ"
+      },
+      {
+        "level": 4,
+        "text": "سطح"
+      },
+      {
+        "level": 4,
+        "text": "سطح مکمل"
+      },
+      {
+        "level": 3,
+        "text": "مقیاس تایپوگرافی"
+      },
+      {
+        "level": 3,
+        "text": "فاصله، گوشه و سایه"
+      },
+      {
+        "level": 4,
+        "text": "مقیاس فاصله"
+      },
+      {
+        "level": 4,
+        "text": "شعاع گوشه"
+      },
+      {
+        "level": 4,
+        "text": "ارتفاع و سایه"
+      },
+      {
+        "level": 2,
+        "text": "اجزایی که در مرورگر واقعی کار می‌کنند"
+      },
+      {
+        "level": 3,
+        "text": "دکمه‌ها و نشانه‌ها"
+      },
+      {
+        "level": 3,
+        "text": "تب‌ها و پرسش‌های متداول"
+      },
+      {
+        "level": 3,
+        "text": "فرم نمونه"
+      },
+      {
+        "level": 2,
+        "text": "از برگهٔ نمونه تا صفحهٔ واقعی"
+      },
+      {
+        "level": 3,
+        "text": "Loop Item برای آرشیو"
+      },
+      {
+        "level": 3,
+        "text": "بخش قهرمانِ صفحه"
+      },
+      {
+        "level": 3,
+        "text": "فرم تماس المنتور"
+      },
+      {
+        "level": 2,
+        "text": "از این برگه تا المنتور؛ بدون HTML چسبان"
+      },
+      {
+        "level": 3,
+        "text": "کشف نسخه و ویجت‌ها"
+      },
+      {
+        "level": 3,
+        "text": "ساخت بخش‌به‌بخش"
+      },
+      {
+        "level": 3,
+        "text": "ذخیره و تأیید هر بخش"
+      },
+      {
+        "level": 2,
+        "text": "شش گیت کیفیت، پیش از هر تحویل"
+      },
+      {
+        "level": 3,
+        "text": "کارکرد"
+      },
+      {
+        "level": 3,
+        "text": "دسترس‌پذیری"
+      },
+      {
+        "level": 3,
+        "text": "رفتار واکنش‌گرا"
+      },
+      {
+        "level": 3,
+        "text": "یکپارچگی فنی"
+      },
+      {
+        "level": 3,
+        "text": "ویرایش‌پذیری المنتور"
+      },
+      {
+        "level": 3,
+        "text": "کارایی"
+      }
+    ],
+    "counts": {
+      "links": 18,
+      "buttons": 10,
+      "controls": 5,
+      "images": 0,
+      "inlineSvgs": 11,
+      "cssTokens": 73
+    }
+  }
+}
