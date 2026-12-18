@@ -1,6 +1,6 @@
 # HANDOFF — تحویل نشست و بازگشایی در نشست بعد
 
-> نشست تحویل: ۲۰۲۶-۱۲-۱۸ | نسخهٔ چارچوب: `0.2.0` | حالت مخزن: `public-master` | وضعیت گیت پیش‌نمونهٔ مرجع: `PASS` (`89/100`, `Professional`, فقط `kind: "prototype"`).
+> نشست تحویل: ۲۰۲۶-۱۲-۱۸ | نسخهٔ چارچوب: `0.2.1` | حالت مخزن: `public-master` | وضعیت گیت پیش‌نمونهٔ مرجع: `PASS` (`89/100`, `Professional`, فقط `kind: "prototype"`).
 
 ## ۱) این نشست چه چیزی ساخت؟
 
@@ -15,12 +15,17 @@
 3. **مستندات عملیاتی فارسی:** `AGENTS.md`، `README.md`، `CONTRIBUTING.md`، `SECURITY.md`، `scripts/README.md`، `skills/README.md`، `examples/README.md` + نمونهٔ ساختگی، `.github/workflows/ci.yml` و `docs/` شامل `START`, `CONTEXT_INDEX`, `ONBOARDING`, `CLIENT_INPUT`, `GITHUB_SYNC`, `WORKFLOW`, `PROJECT_STATUS`, `TASKS`, `DECISIONS` (ADR-001..013), `CHANGELOG`, `ROADMAP`, `TEAM_RULES`, `TEAM_SYNC`, `HANDOFF`, `SKILLS`, `DESIGN_QA`, `DESIGN_SYSTEM`, `ELEMENTOR_ARCHITECTURE`.
 4. **پیش‌نمونه/آزمایشگاه مرجع و QA اختیاری:** `prototype/` (فارسی/RTL، ۷۳ توکن، فونت محلی، JS خالص) و `qa/` (۷ ابزار + سناریو + ۹۷ کد در نقشهٔ اصلاح). این‌ها فقط فیکسچر/آزمایشگاه مرجع‌اند و پیش‌فرض همهٔ پروژه‌ها نیستند.
 5. **فولدر استارتر:** یک کپی `private-project` بیرون از مخزن عمومی در `C:\Users\MDNsys\Downloads\WebDoc-starter` با `init-project.mjs --offline` ساخته شد؛ `.framework-mode=private-project`، ignoreهای خصوصی، `docs/project/*` از قالب‌ها، قالب‌های `client-input/*` ساخته‌شده، commitهای اولیهٔ محلی (`chore: initialize private project from framework template` و `chore: materialize client-intake templates in starter`)؛ `check-secrets` (۰ یافته، حالت `private-project`) و `onboard` روی آن اجرا شد. برای هر پروژهٔ جدید یک کپی با نام دیگر بگیرید.
+6. **انتشار عمومی روی GitHub (v0.2.1):**
+   - مخزن **PUBLIC** روی `https://github.com/vcabolfazl/WebDoc` (شاخهٔ `main`، remote=`origin`)؛ push تأییدشده با `git ls-remote` (HEAD = HEAD محلی)؛ commitهای `75e425a`، `397c8bc` و `afb57ba`.
+   - `README.md` دوزبانه (انگلیسی برای کشف‌پذیری GitHub، سپس فارسی) با نشان‌ها، جدول ویژگی‌ها، نمودار Mermaid، شروع سریع، ساخت پروژهٔ خصوصی، نقشهٔ مستندات و محدودیت‌های صادقانه.
+   - description و ۲۰ topic مخزن با GitHub API تنظیم شد (ADR-014).
+   - اجرای اول CI به‌دلیل نبود هویت git در رانر تازه شکست خورد؛ با `gitCommitArgs` در `scripts/lib/framework.mjs` (استفاده در `init-project.mjs` و `sync.mjs`) و آزمون رگرسیون رفع شد (ADR-015)؛ `node --test` → ۱۳/۱۳ پاس.
 
 ## ۲) نتایج تأییدشده (منبع: `qa/reports/` و اجرای ابزارها)
 
 | موضوع | نتیجه |
 | --- | --- |
-| آزمون‌های چارچوب | `node --test scripts/tests/framework.test.mjs` → ۱۲/۱۲ پاس |
+| آزمون‌های چارچوب | `node --test scripts/tests/framework.test.mjs` → ۱۳/۱۳ پاس (شامل آزمون رگرسیون هویت git) |
 | اسکن راز/مرز ریشه | `node scripts/check-secrets.mjs` → ۰ یافته |
 | `design-audit` | `44/44` پاس، ۰ خطا، ۰ هشدار؛ HTML ۴۲٫۷KB، CSS ۴۲٫۷KB، JS ۷٫۶KB، فونت ۱۰۸٫۵KB، تصویر ۰KB |
 | `design-system-audit` | ۳ CSS / ۱ JS / ۱ HTML؛ ۷۳ توکن تعریف‌شده = ۷۳ استفاده‌شده؛ ۰ خطا، ۰ هشدار |
@@ -38,7 +43,7 @@
 
 | مورد | وضعیت | ورودی لازم از کاربر |
 | --- | --- | --- |
-| همگام‌سازی GitHub و CI | `BLOCKED` | آدرس مخزن مقصد + توکن/کلید SSH یا نصب/احراز هویت `gh`؛ فعلاً فقط مخزن محلی `main`. CI فقط پس از اتصال و تأیید PRIVATE بودن |
+| همگام‌سازی GitHub و CI | `DONE` | مخزن عمومی `vcabolfazl/WebDoc` منتشر شد؛ remote=`origin`؛ CI فعال و پس از رفع شکست هویت git باید سبز باشد (وضعیت آخرین اجرا در `docs/TEAM_SYNC.md`)؛ برای مخزن **خصوصی** پروژهٔ مشتری همچنان `gh` احراز هویت‌شده یا `GITHUB_TOKEN` لازم است |
 | Skillهای طراحی بیرونی (از جمله منبع اختیاری `emilkowalski/skills`) | `BLOCKED` / `NOT VERIFIED` | منبع رسمی نصب/مجوز و دسترسی؛ سپس تأیید در فهرست مهارت‌های نشست؛ `docs/SKILLS.md` |
 | المنتور/وردپرس زنده و گیت E | `NOT VERIFIED` / `BLOCKED` | URL استیجینگ/زنده + دسترسی مدیر + بکاپ؛ PHP/WP-CLI/Composer نصب نیست و XAMPP اجرا نیست |
 | گیت F با دادهٔ میدانی CWV | `NOT VERIFIED` / `BLOCKED` | URL عمومی/استیجینگ + منبع دادهٔ میدانی معتبر برای موبایل و دسکتاپ (PageSpeed Insights/CrUX/Search Console/RUM) |
@@ -51,7 +56,7 @@
 ## ۴) بازگشایی در نشست بعد (گام‌به‌گام)
 
 1. اسناد L1 را بخوانید: `AGENTS.md` → `docs/CONTEXT_INDEX.md` → در چارچوب `docs/START.md` و `docs/PROJECT_STATUS.md` (در پروژهٔ خصوصی `docs/project/PROJECT_STATUS.md` و `docs/project/HANDOFF.md`).
-2. وضعیت را ببینید: `git status`، `git log --oneline -10` (مخزن محلی؛ remote ندارد).
+2. وضعیت را ببینید: `git status`، `git log --oneline -10`، `git remote -v` (remote=`origin` → `https://github.com/vcabolfazl/WebDoc.git`).
 3. آنبوردینگ آفلاین و زمینهٔ کار را اجرا کنید:
    ```bash
    node scripts/onboard.mjs --offline --json

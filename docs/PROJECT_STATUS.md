@@ -1,19 +1,19 @@
-# PROJECT_STATUS — وضعیت واقعی و شواهد (چارچوب عمومی v0.2.0)
+# PROJECT_STATUS — وضعیت واقعی و شواهد (چارچوب عمومی v0.2.1)
 
-> آخرین به‌روزرسانی: ۲۰۲۶-۱۲-۱۸ | نسخهٔ چارچوب: `0.2.0` | حالت مخزن: `public-master` | دامنه: خودِ **چارچوب عمومی دستیار طراحی سایت**، نه وب‌سایت یک مشتری. هر عدد این سند باید با فایل‌های `qa/reports/` و خروجی ابزارها هم‌خوان باشد؛ در تعارض، گزارش ابزار ملاک است. در پروژهٔ خصوصی، سند `docs/project/PROJECT_STATUS.md` همان پروژه ملاک است.
+> آخرین به‌روزرسانی: ۲۰۲۶-۱۲-۱۸ | نسخهٔ چارچوب: `0.2.1` | حالت مخزن: `public-master` | دامنه: خودِ **چارچوب عمومی دستیار طراحی سایت**، نه وب‌سایت یک مشتری. هر عدد این سند باید با فایل‌های `qa/reports/` و خروجی ابزارها هم‌خوان باشد؛ در تعارض، گزارش ابزار ملاک است. در پروژهٔ خصوصی، سند `docs/project/PROJECT_STATUS.md` همان پروژه ملاک است.
 
 ## ۱) وضعیت کلی
 
 | موضوع | وضعیت | شاهد/توضیح |
 | --- | --- | --- |
-| چارچوب عمومی، ابزارهای آنبوردینگ/پرسش‌نامه/کشف/همگام‌سازی/ساخت پروژه | `DONE` | `scripts/*.mjs`، `scripts/lib/*.mjs`، `node --test scripts/tests/framework.test.mjs` (۱۲/۱۲ پاس) |
+| چارچوب عمومی، ابزارهای آنبوردینگ/پرسش‌نامه/کشف/همگام‌سازی/ساخت پروژه | `DONE` | `scripts/*.mjs`، `scripts/lib/*.mjs`، `node --test scripts/tests/framework.test.mjs` (۱۳/۱۳ پاس) |
 | اسکن راز و مرز عمومی/خصوصی روی ریشه | `DONE` | `node scripts/check-secrets.mjs` → ۰ یافته (اجرای همین تحویل؛ خروجی در گزارش تحویل/CI) |
 | برگهٔ پیش‌نمونهٔ مرجع `prototype/index.html` (`kind: "prototype"`) | `PASS` (فقط دامنهٔ پیش‌نمونه) | `qa/reports/gate-report.json` — تصمیم `PASS`، امتیاز `89/100` (`Professional`) |
 | گیت‌های A/B/C/D/F پیش‌نمونه | `pass` | `gate-report.json` → `gates` |
 | گیت E پیش‌نمونه | `na` | دامنهٔ `prototype`؛ صفحهٔ المنتوری وجود ندارد |
 | گیت E برای صفحهٔ المنتور واقعی | `NOT VERIFIED` | بدون سایت/دسترسی؛ شاهد ویرایش‌پذیری ثبت نشده |
 | گیت F با دادهٔ میدانی CWV | `NOT VERIFIED` | `fieldCwv: null`؛ دادهٔ میدانی برای URL واقعی وجود ندارد |
-| GitHub (remote/fetch/push/CI) | `BLOCKED` | remote، توکن/SSH و `gh` در دسترس نیست؛ فقط مخزن محلی `main` |
+| GitHub (remote/fetch/push/CI) | `DONE` | مخزن PUBLIC روی `https://github.com/vcabolfazl/WebDoc` (شاخهٔ `main`)؛ remote=`origin`؛ push با `git push -u origin main` انجام و با `git ls-remote` تأیید شد؛ CI روی GitHub Actions فعال است |
 | مهارت‌های طراحی بیرونی | `BLOCKED` | در فهرست مهارت‌های تأییدشدهٔ محیط نیستند؛ `docs/SKILLS.md` |
 | پروژهٔ واقعی مشتری اول و بریف آن | `OPEN` | ورودی دریافت نشده؛ `docs/TASKS.md` |
 | مجوز نرم‌افزار چارچوب | `OPEN` | `package.json` → `"license": "UNLICENSED"`؛ فایل `LICENSE` وجود ندارد؛ تصمیم با مالک |
@@ -41,7 +41,7 @@
 - `qa/node_modules` فقط دو وابستگی قفل‌شده دارد: `axe-core@4.14.1` و `playwright-core@1.66.1` (در `.gitignore`). مرورگر دانلود نشد.
 - `php`، `composer`، `wp-cli`، `gh` و `docker` در PATH نصب نیستند؛ این ابزارها فقط برای وردپرس/المنتور یا GitHub لازم می‌شوند و مانع QA پیش‌نمونه نیستند.
 - Skillهای تأییدشدهٔ محیط طبق فهرست نشست: `browser`، `opencode`، `report` (هیچ‌کدام Skill طراحی نیستند و در این کار استفاده/ادعا نشده‌اند). Skill طراحی بیرونی نصب نیست؛ `skills/` فقط `README.md` دارد.
-- گیت: مخزن محلی روی شاخهٔ `main`؛ بدون remote؛ کامیت‌های محلی Conventional Commits. اسناد `client-input/` و `workspace/` تولیدشده در `public-master` توسط `.gitignore` پوشش داده می‌شوند و کامیت نمی‌شوند.
+- گیت: مخزن روی شاخهٔ `main` با remote=`origin` → `https://github.com/vcabolfazl/WebDoc.git` (PUBLIC، منتشرشده)؛ کامیت‌ها با Conventional Commits. اسناد `client-input/` و `workspace/` تولیدشده در `public-master` توسط `.gitignore` پوشش داده می‌شوند و کامیت نمی‌شوند.
 
 ## ۴) تأییدنشده‌ها و محدودیت‌ها (صادقانه)
 
@@ -50,7 +50,7 @@
 | المنتور/وردپرس زنده (کشف، ساخت بومی، Loop Grid، فرم واقعی) | `NOT VERIFIED` / `BLOCKED` | هیچ سایت واقعی و دسترسی مدیری در اختیار نبود؛ نیاز به URL استیجینگ + دسترسی + بکاپ |
 | گیت E (ویرایش‌پذیری صفحهٔ المنتور) | `NOT VERIFIED` | شاهد عینی تغییر در پنل المنتور و مشاهده در فرانت‌اند ثبت نشده |
 | گیت F برای صفحهٔ المنتور و CWV میدانی | `NOT VERIFIED` / `BLOCKED` | `fieldCwv: null`؛ دادهٔ میدانی معتبر برای موبایل/دسکتاپ لازم است؛ دادهٔ آزمایشگاهی جای آن را نمی‌گیرد |
-| همگام‌سازی GitHub و CI | `BLOCKED` | remote، توکن/SSH و `gh` موجود نیست؛ فایل `.github/workflows/ci.yml` آماده است اما اجرای راه دور تأییدنشده |
+| همگام‌سازی GitHub و CI | `DONE` | مخزن عمومی `vcabolfazl/WebDoc` منتشر شد؛ CI اجرا شد؛ اجرای اول به‌دلیل نبود هویت git در رانر شکست خورد و با `gitCommitArgs` رفع شد (جزئیات در `CHANGELOG` و `TEAM_SYNC`) |
 | مهارت‌های طراحی بیرونی (از جمله منبع اختیاری `emilkowalski/skills`) | `BLOCKED` / `NOT VERIFIED` | منبع/نصب/تأیید در فهرست مهارت‌های محیط انجام نشده؛ `docs/SKILLS.md` |
 | آزمون دستی صفحه‌خوان واقعی (NVDA/VoiceOver) | `NOT VERIFIED` | انجام نشده؛ T-20 |
 | Firefox، Safari، Edge و دستگاه واقعی موبایل | `NOT VERIFIED` | فقط Chrome 158 روی Windows آزمایش شد؛ T-21 |
@@ -68,6 +68,7 @@
 
 ## ۶) قدم بعدی
 
-1. دریافت ورودی‌های مسدود از کاربر: مجوز نرم‌افزار، GitHub (remote/توکن یا `gh`)، بریف پروژهٔ اول، و در صورت تمایل منبع Skill بیرونی.
+1. دریافت ورودی‌های مسدود باقی‌مانده از کاربر: مجوز نرم‌افزار، بریف پروژهٔ اول، و در صورت تمایل منبع Skill بیرونی.
 2. شروع پروژهٔ واقعی در یک کپی مستقل/مخزن خصوصی؛ تکمیل آنبوردینگ تا `READY`/`READY WITH ASSUMPTIONS`.
 3. پیش از تحویل تولیدی: انجام T-20 و T-21؛ و برای صفحهٔ المنتور، طی مراحل `docs/ELEMENTOR_ARCHITECTURE.md` و ثبت شواهد E/F.
+4. برای پروژهٔ خصوصی روی GitHub: `gh` نصب/احراز هویت شود یا `GITHUB_TOKEN` در محیط باشد تا `sync.mjs --verify-private`/`--push` و `init-project.mjs --github` کار کنند.

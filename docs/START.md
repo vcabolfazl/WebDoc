@@ -15,7 +15,7 @@
 
 ## ۲) در شروع هر نشست (چک‌لیست)
 
-1. `git status` و `git log --oneline -5` را ببینید (در این محیط فقط مخزن محلی `main` است و remote ندارد).
+1. `git status` و `git log --oneline -5` و `git remote -v` را ببینید (remote=`origin` → `https://github.com/vcabolfazl/WebDoc.git`؛ مخزن PUBLIC روی شاخهٔ `main`).
 2. در پروژه/چارچوب، آنبوردینگ و آمادگی را اجرا کنید:
    ```bash
    node scripts/onboard.mjs --offline --json
@@ -38,7 +38,7 @@ node scripts/onboard.mjs --offline --no-write --no-templates --json
 node scripts/context.mjs --list --json
 ```
 
-انتظار: اسکن ۰ یافته؛ ۱۲/۱۲ آزمون چارچوب پاس؛ خروجی آمادگی مطابق وضعیت واقعی پروژه/چارچوب.
+انتظار: اسکن ۰ یافته؛ ۱۳/۱۳ آزمون چارچوب پاس؛ خروجی آمادگی مطابق وضعیت واقعی پروژه/چارچوب.
 
 ## ۴) اجرای QA پیش‌نمونهٔ مرجع (اختیاری؛ فقط برای `prototype/`)
 
@@ -95,7 +95,7 @@ node scripts/onboard.mjs --offline --json
 
 ## ۸) در این اسنپ‌شات چه چیزی مسدود/تأییدنشده است؟
 
-- همگام‌سازی GitHub و CI: remote، توکن/SSH و `gh` در دسترس نیست (`BLOCKED`).
+- همگام‌سازی GitHub و CI: **انجام شد** — مخزن PUBLIC `vcabolfazl/WebDoc` منتشر و CI فعال است؛ فقط برای مخزن **خصوصی** پروژهٔ مشتری همچنان `gh` احراز هویت‌شده یا `GITHUB_TOKEN` لازم است.
 - المنتور و وردپرس زنده: سایت/دسترسی مدیر موجود نیست؛ گیت E و F صفحهٔ المنتور `NOT VERIFIED`.
 - دادهٔ میدانی CWV: ثبت نشده؛ `fieldCwv: null`.
 - Skillهای طراحی بیرونی: نصب/تأیید نشده (`BLOCKED`).

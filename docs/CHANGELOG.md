@@ -2,6 +2,23 @@
 
 > قالب بر پایهٔ Keep a Changelog و نسخه‌گذاری معنایی. تاریخ‌ها میلادی (YYYY-MM-DD) و به‌وقت UTC ثبت می‌شوند.
 
+## [0.2.1] — 2026-12-18
+
+### Added
+
+- **انتشار عمومی مخزن:** چارچوب روی `https://github.com/vcabolfazl/WebDoc` (شاخهٔ `main`، PUBLIC) منتشر شد؛ توضیح مخزن و ۲۰ topic برای جست‌وجوی GitHub تنظیم شد.
+- **README دوزبانه و سئوشده:** بازنویسی کامل `README.md` با بخش انگلیسی (برای جست‌وجوی GitHub) + بخش فارسی، جدول امکانات، نمودار جریان کار، راهنمای شروع سریع، راهنمای ساخت پروژهٔ خصوصی، جعبه‌ابزار QA، ساختار مخزن و وضعیت صادقانهٔ شواهد.
+- **آزمون رگرسیون:** `init-project` باید حتی وقتی git هویت `user.name`/`user.email` ندارد (رانر تازهٔ CI) هم commit اولیه بزند.
+
+### Fixed
+
+- **commit بدون هویت git:** `scripts/lib/framework.mjs` تابع `gitCommitArgs` را گرفت و `init-project.mjs` و `sync.mjs` هنگام نبود هویت git از هویت جایگزین (`Website Design Agent Framework <framework@localhost>`) با `-c` استفاده می‌کنند؛ پیش‌تر commit اولیه در GitHub Actions شکست می‌خورد و آزمون ۸ fail می‌شد.
+
+### Changed
+
+- نسخهٔ چارچوب به `0.2.1` رسید (`package.json`، نشان README).
+- وضعیت GitHub از `BLOCKED` به «منتشرشده» تغییر کرد؛ CI روی GitHub Actions فعال شد.
+
 ## [0.2.0] — 2026-12-18
 
 ### Added

@@ -14,11 +14,13 @@
 | ADR-006 | گیت شواهد‌محور Hexa (A–F) با `review.json` بازبین مستقل و نقشهٔ اصلاح ۱۰۰٪ | پذیرفته‌شده | ۲۰۲۶-۱۲-۱۸ |
 | ADR-007 | فونت محلی Vazirmatn متغیر با `font-display: optional` + preload | پذیرفته‌شده | ۲۰۲۶-۱۲-۱۸ |
 | ADR-008 | جایگزین‌های درون‌مخزنی برای مهارت‌های بیرونی غیرقابل‌نصب | پذیرفته‌شده | ۲۰۲۶-۱۲-۱۸ |
-| ADR-009 | عدم ادعای همگام‌سازی GitHub تا اتصال واقعی remote | پذیرفته‌شده | ۲۰۲۶-۱۲-۱۸ |
+| ADR-009 | عدم ادعای همگام‌سازی GitHub تا اتصال واقعی remote | پذیرفته‌شده (به‌روزشده با ADR-014) | ۲۰۲۶-۱۲-۱۸ |
 | ADR-010 | المنتور بومی بخش‌به‌بخش + Loop Grid + diff ساختاری پس از هر ذخیره | پذیرفته‌شده | ۲۰۲۶-۱۲-۱۸ |
 | ADR-011 | مرز روشن دادهٔ آزمایشگاهی و میدانی CWV؛ Gate E/F برای صفحهٔ المنتور | پذیرفته‌شده | ۲۰۲۶-۱۲-۱۸ |
 | ADR-012 | معماری داده‌های گزارش: ابزارها تولید می‌کنند، فقط `review.json` دستی است | پذیرفته‌شده | ۲۰۲۶-۱۲-۱۸ |
 | ADR-013 | فولدر استارتر قابل‌کپی بیرون از مخزن عمومی (`WebDoc-starter`) برای شروع سریع پروژهٔ خصوصی | پذیرفته‌شده | ۲۰۲۶-۱۲-۱۸ |
+| ADR-014 | انتشار عمومی چارچوب روی GitHub + README دوزبانهٔ سئوشده + توضیح و topicهای مخزن | پذیرفته‌شده | ۲۰۲۶-۱۲-۱۸ |
+| ADR-015 | هویت جایگزین git در کامیت‌های خودکار وقتی `user.name`/`user.email` تنظیم نیست | پذیرفته‌شده | ۲۰۲۶-۱۲-۱۸ |
 
 ---
 
@@ -112,3 +114,17 @@
 - **تصمیم:** فولدر استارتر با `node scripts/init-project.mjs --target ../WebDoc-starter --slug webdoc-starter --offline` بیرون از مخزن ساخته می‌شود (در این محیط: `C:\Users\MDNsys\Downloads\WebDoc-starter`)؛ شامل `.framework-mode=private-project`، ignoreهای خصوصی، `docs/project/*` از قالب‌ها، قالب‌های `client-input/*` و commitهای اولیهٔ محلی. برای هر پروژهٔ جدید یک کپی جدا با نام دیگر گرفته می‌شود.
 - **پیامد:** استارتر یک الگوی کپی است، نه مخزن پروژه؛ دادهٔ مشتری هرگز در `public-master` یا در خود استارترِ مشترک قرار نمی‌گیرد. هر پروژهٔ واقعی پس از کپی، مخزن GitHub **PRIVATE** مستقل خود را می‌گیرد.
 - **شاهد:** `scripts/init-project.mjs`، `docs/ONBOARDING.md` بند ۶، `README.md`، `docs/TASKS.md` (T-39).
+
+### ADR-014 — انتشار عمومی چارچوب روی GitHub + README دوزبانهٔ سئوشده
+
+- **زمینه:** کاربر خواست نسخهٔ قابل انتشار چارچوب روی `https://github.com/vcabolfazl/WebDoc.git` منتشر شود، یک README حرفه‌ای/کامل/سئوشده نوشته شود و استفاده از آن آموزش داده شود؛ همچنین مخزن برای جست‌وجوی GitHub قابل‌کشف باشد.
+- **تصمیم:** مخزن **PUBLIC** با شاخهٔ `main` و remote=`origin`؛ README دوزبانه (انگلیسی برای کشف‌پذیری GitHub، سپس بخش فارسی) با نشان‌ها، جدول ویژگی‌ها، نمودار Mermaid، شروع سریع، ساخت پروژهٔ خصوصی، نقشهٔ مستندات و محدودیت‌های صادقانه؛ توضیح مخزن (description) و ۲۰ topic (مثل `ai-agent`, `ai-coding-agent`, `website-design`, `wordpress`, `elementor`, `rtl`, `wcag`, `qa-automation`) از طریق GitHub API تنظیم شد. مجوز همچنان `UNLICENSED` و بدون فایل `LICENSE` است.
+- **پیامد:** کشف‌پذیری از جست‌وجوی GitHub؛ هیچ دادهٔ مشتری در مخزن عمومی نیست؛ CI روی GitHub Actions فعال است؛ تغییر description/topicها نیازمند دسترسی API/مالک است. ادعای «push شد/همگام شد» فقط با شاهد `git ls-remote` و پاسخ API مجاز است.
+- **شاهد:** `git ls-remote origin` (HEAD = HEAD محلی)؛ پاسخ موفق `PATCH /repos/vcabolfazl/WebDoc` و `PUT /repos/vcabolfazl/WebDoc/topics`؛ `README.md`؛ `docs/TEAM_SYNC.md`.
+
+### ADR-015 — هویت جایگزین git در کامیت‌های خودکار
+
+- **زمینه:** اجرای اول CI روی رانر تازهٔ Ubuntu شکست خورد؛ چون `git config user.name`/`user.email` تنظیم نبود، کامیت اولیهٔ `init-project.mjs` (و `sync.mjs --commit`) خطا داد.
+- **تصمیم:** تابع `gitCommitArgs(root, args)` در `scripts/lib/framework.mjs`: اگر هویت git تنظیم‌شده باشد همان `commit` را برمی‌گرداند؛ وگرنه `-c user.name=Website Design Agent Framework -c user.email=framework@localhost` را پیش از `commit` می‌گذارد. در `init-project.mjs` و `sync.mjs` استفاده شد. آزمون رگرسیون با `GIT_CONFIG_GLOBAL/SYSTEM/NOSYSTEM` و `HOME/USERPROFILE` خالی اضافه شد.
+- **پیامد:** کامیت‌های خودکار در محیط‌های بدون هویت (CI، پوشهٔ تازه) کار می‌کنند؛ وقتی کاربر هویت واقعی دارد، دست‌نخورده باقی می‌ماند.
+- **شاهد:** `scripts/tests/framework.test.mjs` → ۱۳/۱۳ پاس؛ اجرای سبز CI پس از push (بخش `docs/TEAM_SYNC.md`).

@@ -1,6 +1,6 @@
 {
   "name": "website-design-agent-framework",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Reusable website design agent framework: adaptive onboarding, client input management, progressive context loading, safe GitHub sync, and optional evidence-based QA gates.",
   "license": "UNLICENSED",

@@ -6,7 +6,7 @@
 
 [![CI](https://github.com/vcabolfazl/WebDoc/actions/workflows/ci.yml/badge.svg)](https://github.com/vcabolfazl/WebDoc/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/Node.js-%E2%89%A518-339933?logo=node.js&logoColor=white)](https://nodejs.org)
-[![Version](https://img.shields.io/badge/version-0.2.0-1b4f7a)](#)
+[![Version](https://img.shields.io/badge/version-0.2.1-1b4f7a)](#)
 [![WCAG](https://img.shields.io/badge/WCAG-2.2%20AA-0a7d4f)](#optional-qa-toolkit)
 [![AI agents](https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex%20%7C%20Cursor%20%7C%20any%20agent-6f42c1)](#works-with-any-ai-coding-agent)
 

@@ -19,9 +19,9 @@
 
 | فعالیت | وضعیت | ورودی لازم برای رفع انسداد |
 | --- | --- | --- |
-| همگام‌سازی GitHub (remote + push) | **BLOCKED** — فقط مخزن محلی `main` | آدرس مخزن مقصد + توکن/کلید SSH |
+| همگام‌سازی GitHub (remote + push) | **تکمیل‌شده** — مخزن PUBLIC `vcabolfazl/WebDoc`، شاخهٔ `main`، remote=`origin` | — |
 | نصب مهارت‌های طراحی بیرونی | **BLOCKED** — در دسترس نیستند | منبع نصب رسمی/مجوز و دسترسی |
-| CI خودکار روی GitHub | **BLOCKED** — وابسته به remote | اتصال GitHub + تعریف گردش‌کار CI |
+| CI خودکار روی GitHub | **فعال** — `.github/workflows/ci.yml` روی GitHub Actions؛ پس از رفع شکست هویت git، اجرای سبز در `docs/TEAM_SYNC.md` ثبت می‌شود | — |
 | دادهٔ میدانی Core Web Vitals | **NOT VERIFIED** — `fieldCwv: null` | URL عمومی/استیجینگ + منبع دادهٔ میدانی (PageSpeed/CrUX/Search Console/RUM) |
 
 ## معیار خروج هر فاز (تفصیلی)
