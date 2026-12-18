@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   git,
+  gitCommitArgs,
   parseArgs,
   readFrameworkMode,
   resolveRoot,
@@ -140,7 +141,7 @@ Exit codes: 0 completed/safe, 1 failure/unsafe, 2 blocked or not verified.`);
       output(args, { action: 'commit', root, mode, ok: true, commit: { ...commit, committed: false, staged: [] } }, '[sync:commit] nothing to commit.');
       commitResult = { ...commit, committed: false, staged: [] };
     } else {
-      const commitRes = git(root, ['commit', '-m', message]);
+      const commitRes = git(root, gitCommitArgs(root, ['-m', message]));
       if (!commitRes.ok) {
         output(args, { action: 'commit', root, mode, ok: false, commit: { ...commit, staged, error: (commitRes.stderr || commitRes.stdout).slice(0, 1000) }, staged }, `[sync:commit] git commit failed: ${(commitRes.stderr || commitRes.stdout).slice(0, 500)}`);
         process.exit(1);

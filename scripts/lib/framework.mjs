@@ -186,6 +186,22 @@ export function git(root, args = [], opts = {}) {
   return run('git', ['-C', root, ...args], opts);
 }
 
+/**
+ * Build git commit args that fall back to a framework identity when the repo (and global config)
+ * has no user.name/user.email — e.g. fresh CI runners or a brand-new `git init` directory.
+ */
+export function gitCommitArgs(root, args = []) {
+  const name = git(root, ['config', 'user.name']);
+  const email = git(root, ['config', 'user.email']);
+  const hasIdentity = Boolean(name.ok && name.stdout && email.ok && email.stdout);
+  if (hasIdentity) return ['commit', ...args];
+  return [
+    '-c', 'user.name=Website Design Agent Framework',
+    '-c', 'user.email=framework@localhost',
+    'commit', ...args,
+  ];
+}
+
 /** Find an executable by name on PATH (cross-platform), without spawning a shell. */
 export function findExecutable(name) {
   if (!name) return null;

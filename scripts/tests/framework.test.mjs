@@ -554,6 +554,36 @@ test('init-project creates an independent private workspace and refuses unsafe t
   }
 });
 
+test('init-project commits even when git has no configured identity (fresh CI runner)', () => {
+  const tmp = mkTmp();
+  try {
+    const emptyCfg = path.join(tmp, 'empty.gitconfig');
+    fs.writeFileSync(emptyCfg, '', 'utf8');
+    const target = path.join(tmp, 'no-identity');
+    const res = runNode('init-project.mjs', [
+      '--root', REAL_ROOT,
+      '--target', target,
+      '--slug', 'no-identity',
+      '--offline',
+      '--json',
+    ], {
+      env: {
+        GIT_CONFIG_GLOBAL: emptyCfg,
+        GIT_CONFIG_SYSTEM: emptyCfg,
+        GIT_CONFIG_NOSYSTEM: '1',
+        HOME: tmp,
+        USERPROFILE: tmp,
+      },
+    });
+    assert.equal(res.status, 0, res.stderr + res.stdout);
+    const data = res.json();
+    assert.equal(data.git.committed, true);
+    assert.match(gitCmd(target, ['log', '-1', '--pretty=%an <%ae>']), /Website Design Agent Framework/);
+  } finally {
+    cleanTmp(tmp);
+  }
+});
+
 test('update-docs appends and updates CHANGELOG, TASKS, DECISIONS, TEAM_SYNC idempotently', () => {
   const root = createFixture({ mode: 'public-master' });
   try {

@@ -7,6 +7,7 @@ import {
   ensureDir,
   findExecutable,
   git,
+  gitCommitArgs,
   parseArgs,
   readFrameworkMode,
   readJsonIfExists,
@@ -337,7 +338,7 @@ Exit codes: 0 local project ready (no GitHub requested or GitHub complete);
       if (!beforeCommit.ok) {
         warnings.push(`Secret scan blocked initial commit: ${beforeCommit.findings.length} finding(s). Nothing committed.`);
       } else {
-        const commit = git(target, ['commit', '-m', 'chore: initialize private project from framework template']);
+        const commit = git(target, gitCommitArgs(target, ['-m', 'chore: initialize private project from framework template']));
         if (commit.ok) {
           result.git.committed = true;
           result.git.hash = git(target, ['rev-parse', '--short', 'HEAD']).stdout;
