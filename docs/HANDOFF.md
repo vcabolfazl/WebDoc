@@ -43,7 +43,7 @@
 
 | مورد | وضعیت | ورودی لازم از کاربر |
 | --- | --- | --- |
-| همگام‌سازی GitHub و CI | `DONE` | مخزن عمومی `vcabolfazl/WebDoc` منتشر شد؛ remote=`origin`؛ CI فعال و پس از رفع شکست هویت git باید سبز باشد (وضعیت آخرین اجرا در `docs/TEAM_SYNC.md`)؛ برای مخزن **خصوصی** پروژهٔ مشتری همچنان `gh` احراز هویت‌شده یا `GITHUB_TOKEN` لازم است |
+| همگام‌سازی GitHub و CI | `DONE` | مخزن عمومی `vcabolfazl/WebDoc` منتشر شد؛ remote=`origin`؛ CI روی `2c15542` سبز شد (اجرای `50344267173`، هر دو job موفق)؛ برای مخزن **خصوصی** پروژهٔ مشتری همچنان `gh` احراز هویت‌شده یا `GITHUB_TOKEN` لازم است |
 | Skillهای طراحی بیرونی (از جمله منبع اختیاری `emilkowalski/skills`) | `BLOCKED` / `NOT VERIFIED` | منبع رسمی نصب/مجوز و دسترسی؛ سپس تأیید در فهرست مهارت‌های نشست؛ `docs/SKILLS.md` |
 | المنتور/وردپرس زنده و گیت E | `NOT VERIFIED` / `BLOCKED` | URL استیجینگ/زنده + دسترسی مدیر + بکاپ؛ PHP/WP-CLI/Composer نصب نیست و XAMPP اجرا نیست |
 | گیت F با دادهٔ میدانی CWV | `NOT VERIFIED` / `BLOCKED` | URL عمومی/استیجینگ + منبع دادهٔ میدانی معتبر برای موبایل و دسکتاپ (PageSpeed Insights/CrUX/Search Console/RUM) |

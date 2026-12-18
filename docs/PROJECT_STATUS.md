@@ -13,7 +13,7 @@
 | گیت E پیش‌نمونه | `na` | دامنهٔ `prototype`؛ صفحهٔ المنتوری وجود ندارد |
 | گیت E برای صفحهٔ المنتور واقعی | `NOT VERIFIED` | بدون سایت/دسترسی؛ شاهد ویرایش‌پذیری ثبت نشده |
 | گیت F با دادهٔ میدانی CWV | `NOT VERIFIED` | `fieldCwv: null`؛ دادهٔ میدانی برای URL واقعی وجود ندارد |
-| GitHub (remote/fetch/push/CI) | `DONE` | مخزن PUBLIC روی `https://github.com/vcabolfazl/WebDoc` (شاخهٔ `main`)؛ remote=`origin`؛ push با `git push -u origin main` انجام و با `git ls-remote` تأیید شد؛ CI روی GitHub Actions فعال است |
+| GitHub (remote/fetch/push/CI) | `DONE` | مخزن PUBLIC روی `https://github.com/vcabolfazl/WebDoc` (شاخهٔ `main`)؛ remote=`origin`؛ push با `git push -u origin main` انجام و با `git ls-remote` تأیید شد؛ CI روی GitHub Actions فعال است و روی `2c15542` سبز شد (اجرای `50344267173`، هر دو job موفق) |
 | مهارت‌های طراحی بیرونی | `BLOCKED` | در فهرست مهارت‌های تأییدشدهٔ محیط نیستند؛ `docs/SKILLS.md` |
 | پروژهٔ واقعی مشتری اول و بریف آن | `OPEN` | ورودی دریافت نشده؛ `docs/TASKS.md` |
 | مجوز نرم‌افزار چارچوب | `OPEN` | `package.json` → `"license": "UNLICENSED"`؛ فایل `LICENSE` وجود ندارد؛ تصمیم با مالک |

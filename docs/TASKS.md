@@ -19,7 +19,7 @@
 | T-40 | کامیت محلی چارچوب با Conventional Commits (بدون push) | `DONE` | `git log --oneline` روی شاخهٔ `main` (محلی؛ بدون remote): `75e425a` (`feat: initialize reusable website design agent framework v0.2.0`) و commitهای مستندات این نشست |
 | T-41 | تکمیل نشست ادامه: رفع placeholderهای مستندات، هم‌راستاسازی ارقام `DESIGN_QA.md` با گزارش‌ها، ثبت ADR-013 و ساخت واقعی استارتر/کامیت‌ها | `DONE` | این نشست: `docs/{DESIGN_QA,TEAM_SYNC,CHANGELOG,HANDOFF,DECISIONS,TASKS,PROJECT_STATUS}.md`، `README.md`؛ `node --test scripts/tests/framework.test.mjs` (۱۲/۱۲)؛ `node scripts/check-secrets.mjs` (۰ یافته) |
 | T-42 | انتشار عمومی چارچوب روی GitHub + README دوزبانهٔ سئوشده + توضیح و topicهای مخزن | `DONE` | `https://github.com/vcabolfazl/WebDoc` (PUBLIC، شاخهٔ `main`)؛ remote=`origin`؛ push تأییدشده با `git ls-remote` (HEAD=local HEAD)؛ توضیح + ۲۰ topic با API تنظیم شد؛ `README.md` بازنویسی شد |
-| T-43 | رفع شکست CI در commit اولیه (`init-project` بدون هویت git) + آزمون رگرسیون | `DONE` | `gitCommitArgs` در `scripts/lib/framework.mjs`؛ استفاده در `init-project.mjs` و `sync.mjs`؛ آزمون جدید در `framework.test.mjs` (۱۳/۱۳ پاس)؛ نتیجهٔ اجرای CI پس از push در `docs/TEAM_SYNC.md` ثبت می‌شود |
+| T-43 | رفع شکست CI در commit اولیه (`init-project` بدون هویت git) + آزمون رگرسیون | `DONE` | `gitCommitArgs` در `scripts/lib/framework.mjs`؛ استفاده در `init-project.mjs` و `sync.mjs`؛ آزمون جدید در `framework.test.mjs` (۱۳/۱۳ پاس)؛ CI پس از push روی `2c15542` سبز شد (اجرای `50344267173`؛ هر دو job موفق) |
 
 ## ۲) انجام‌شده — پیش‌نمونهٔ مرجع و QA (v0.1.x / مرجع)
 
