@@ -17,6 +17,7 @@
 | مهارت‌های طراحی بیرونی | `BLOCKED` | در فهرست مهارت‌های تأییدشدهٔ محیط نیستند؛ `docs/SKILLS.md` |
 | پروژهٔ واقعی مشتری اول و بریف آن | `OPEN` | ورودی دریافت نشده؛ `docs/TASKS.md` |
 | مجوز نرم‌افزار چارچوب | `OPEN` | `package.json` → `"license": "UNLICENSED"`؛ فایل `LICENSE` وجود ندارد؛ تصمیم با مالک |
+| فولدر استارتر قابل‌کپی برای شروع پروژهٔ جدید | `DONE` | `C:\Users\MDNsys\Downloads\WebDoc-starter` (بیرون از مخزن عمومی)؛ `.framework-mode=private-project`؛ commitهای `eb26268` و `7f077cc`؛ `check-secrets` → ۰ یافته؛ `onboard` → `mode: private-project` |
 
 ## ۲) شواهد تأییدشده (گزارش‌های ذخیره‌شده در ۲۰۲۶-۱۲-۱۸)
 
@@ -63,7 +64,7 @@
 - `qa/reports/screenshots/*.png` شواهد بصری سه عرض هستند؛ ارتفاع بلند طبیعی یک برگهٔ آزمایشگاهی است.
 - ارقام LCP/CLS آزمایشگاهی بین اجراها نوسان دارند (مثلاً LCP دسکتاپ در بازه‌های مختلف چند صد میلی‌ثانیه)؛ ارقام این سند از آخرین گزارش‌های ذخیره‌شده است.
 - فیکسچرهای `qa/fixtures/elementor/*.json` شبیه‌سازی‌شده‌اند و Export واقعی وردپرس نیستند؛ فقط ابزار diff را آزموده‌اند.
-- فولدر استارتر این محیط (کپی `private-project` بیرون از مخزن عمومی) با `scripts/init-project.mjs --offline` ساخته و با `onboard.mjs`/`check-secrets.mjs` بررسی شده است؛ جزئیات در `docs/HANDOFF.md` و گزارش تحویل آمده است.
+- فولدر استارتر این محیط در `C:\Users\MDNsys\Downloads\WebDoc-starter` (کپی `private-project` بیرون از مخزن عمومی) با `scripts/init-project.mjs --offline` ساخته و با `onboard.mjs`/`check-secrets.mjs` بررسی شده است؛ جزئیات در `docs/HANDOFF.md` و `docs/TEAM_SYNC.md` آمده است.
 
 ## ۶) قدم بعدی
 

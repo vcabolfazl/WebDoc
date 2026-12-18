@@ -68,6 +68,25 @@
 
 **وضعیت تحویل:** کامل برای دامنهٔ «آماده‌سازی سیستم و پیش‌نمونهٔ آزمایشگاهی»؛ ناتمام/تأییدنشده برای المنتور زنده، CWV میدانی، GitHub و مهارت‌های بیرونی.
 
+### نشست ۲۰۲۶-۱۲-۱۸ — ادامه و تکمیل تحویل (نشست دوم)
+
+**زمینه:** نشست قبلی با اتمام توکن متوقف شد؛ در این محیط commit محلی و فولدر استارترِ ادعاشده وجود نداشت و چند placeholder در مستندات مانده بود.
+
+**تحویل‌ها:**
+
+- ساخت واقعی فولدر استارتر در `C:\Users\MDNsys\Downloads\WebDoc-starter` با `init-project.mjs --offline` (commitهای `eb26268` و `7f077cc`)؛ تأیید با `check-secrets` (۰ یافته، حالت `private-project`) و `onboard --offline --no-write` (`mode: private-project`، `readiness: BLOCKED` چون هنوز بریف مشتری نیست).
+- ثبت commit محلی چارچوب روی `main`: `75e425a` (`feat: initialize reusable website design agent framework v0.2.0`) و commit مستندات این نشست.
+- رفع placeholderهای `docs/TEAM_SYNC.md`، `docs/DESIGN_QA.md` و `docs/CHANGELOG.md`؛ هم‌راستاسازی ارقام `DESIGN_QA.md` با `qa/reports/`؛ افزودن بخش `[0.2.0]` به `CHANGELOG`؛ اصلاح بازهٔ ADR در `HANDOFF`؛ ثبت `ADR-013` (فولدر استارتر).
+- به‌روزرسانی `TASKS.md` (T-39/T-40/T-41)، `PROJECT_STATUS.md`، `HANDOFF.md` و `README.md` با مسیر و شواهد واقعی استارتر.
+
+**نتیجهٔ گیت (بدون تغییر):** `PASS` — امتیاز `89/100` (`Professional`) برای `kind: "prototype"`؛ گیت‌های A/B/C/D/F=`pass`، E=`na`.
+
+**آزمون‌های اجراشده در این نشست:** `node --test scripts/tests/framework.test.mjs` → ۱۲/۱۲ پاس؛ `node scripts/check-secrets.mjs` → ۰ یافته (۱۵۲ فایل)؛ `check-secrets`/`onboard` روی استارتر → پاک/`private-project`.
+
+**مسدودها (بدون تغییر):** GitHub/CI (`B-01`)، Skillهای بیرونی (`B-02`)، المنتور زنده و گیت E/F میدانی (`B-03`/`B-04`)، بریف پروژهٔ اول (`B-05`)، مجوز نرم‌افزار (`B-07`).
+
+**وضعیت تحویل:** آماده برای کپی‌گرفتن از فولدر استارتر و شروع پروژهٔ طراحی جدید.
+
 ## ۵) قواعد ثبت در نشست‌های بعد
 
 - در پایان هر نشست: یک ورودی جدید با تاریخ، نقش‌ها، تحویل‌ها، تصمیم‌ها، یافته‌های بازبینی، وضعیت گیت، مسدودها و قدم بعدی اضافه کنید.
